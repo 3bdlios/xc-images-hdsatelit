@@ -1,0 +1,2997 @@
+Package: alsa-topology-conf
+Version: 1.2.5.1-r0
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: a97e75b0abe566476f68f9ac0ea3caef
+Size: 15210
+Filename: alsa-topology-conf_1.2.5.1-r0_all.ipk
+Source: alsa-topology-conf_1.2.5.1.bb
+Description: ALSA topology configuration files
+OE: alsa-topology-conf
+HomePage: https://alsa-project.org
+License: BSD-3-Clause
+Priority: optional
+
+
+Package: alsa-ucm-conf
+Version: 1.2.16.1-r0
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: 342f2ad98e1433bda8b9f8a902661b36
+Size: 123206
+Filename: alsa-ucm-conf_1.2.16.1-r0_all.ipk
+Source: alsa-ucm-conf_1.2.16.1.bb
+Description: ALSA Use Case Manager configuration
+OE: alsa-ucm-conf
+HomePage: https://alsa-project.org
+License: BSD-3-Clause
+Priority: optional
+
+
+Package: ca-certificates
+Version: 20260816-r0
+Depends: openssl, openssl-bin
+Section: libs/network
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: 3cce00e137b1000e3679b6da2c15db65
+Size: 112376
+Filename: ca-certificates_20260816-r0_all.ipk
+Source: ca-certificates_20260816.bb
+Description: Common CA certificates
+OE: ca-certificates
+HomePage: http://packages.debian.org/sid/ca-certificates
+License: GPL-2.0-or-later AND MPL-2.0
+Priority: optional
+
+
+Package: enigma2-plugin-extensions-xcimageinstaller
+Version: 1.4-r4
+Depends: python3-compression, python3-core, python3-json, python3-netclient, python3-threading
+Provides: xc-image-installer
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: e1ec7bdb801acd7f14f522c2ee27da52
+Size: 27464
+Filename: enigma2-plugin-extensions-xcimageinstaller_1.4-r4_all.ipk
+Source: xc-image-installer_1.0.bb
+Description: XC Image Installer: install OpenATV or OpenBH on another multiboot slot of the XC X-CYBER
+OE: xc-image-installer
+HomePage: https://hdsatelit.com
+License: GPL-2.0-only
+Priority: optional
+
+
+Package: enigma2-plugin-systemplugins-hdsrutevechi
+Version: 0.1.0-r0
+Depends: enigma2-hdsatelit, python3-core, python3-twisted-web
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: 4a1c30697c3711cd8b565945486df08e
+Size: 11092
+Filename: enigma2-plugin-systemplugins-hdsrutevechi_0.1.0-r0_all.ipk
+Source: enigma2-plugin-systemplugins-hdsrutevechi.bb
+Description: HDSatelit: compatibilitatea adreselor web vechi
+OE: enigma2-plugin-systemplugins-hdsrutevechi
+HomePage: https://hdsatelit.com
+License: GPL-2.0-only
+Priority: optional
+
+
+Package: enigma2
+Version: 2.7+hds1-r0
+Depends: enigma2-hdsatelit
+Provides: hds-enigma2-compat
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: 4fb264bf2885a41aeb91e2631495673e
+Size: 600
+Filename: enigma2_2.7+hds1-r0_all.ipk
+Source: hds-enigma2-compat.bb
+Description: Numele enigma2 pentru pluginurile scrise pentru alte imagini
+OE: hds-enigma2-compat
+HomePage: https://hdsatelit.com
+License: GPL-2.0-only
+Priority: optional
+
+
+Package: firmware-rt8188fu
+Version: 1.0-r0.hds1
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: 694d85c49bed0f047bf2d55d226f9fd2
+Size: 15582
+Filename: firmware-rt8188fu_1.0-r0.hds1_all.ipk
+Source: firmware-rt8188fu.bb
+Description: Firmware for Realtek 8188fu
+OE: firmware-rt8188fu
+HomePage: https://hdsatelit.com
+License: Firmware-rtlwifi_firmware
+Priority: optional
+
+
+Package: hds-calibration-assets
+Version: 1.0-r1
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: 93e5b21caa89c79837be96f664e8f2f9
+Size: 4520834
+Filename: hds-calibration-assets_1.0-r1_all.ipk
+Source: hds-calibration-assets_1.0.bb
+Description: Native calibration video and audio signals
+OE: hds-calibration-assets
+HomePage: https://hdsatelit.com
+License: GPL-2.0-only
+Priority: optional
+
+
+Package: hds-ceas-pornire
+Version: 1.0-r0
+Depends: enigma2-hdsatelit, python3-core, python3-fcntl, python3-json
+Recommends: update-rc.d
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: 51f63b315bced64008e6153259457db8
+Size: 2762
+Filename: hds-ceas-pornire_1.0-r0_all.ipk
+Source: hds-ceas-pornire.bb
+Description: Sincronizarea orei inainte de pornirea interfetei
+OE: hds-ceas-pornire
+HomePage: https://hdsatelit.com
+License: GPL-2.0-only
+Priority: optional
+
+
+Package: hds-ocr-modele-afr
+Version: 4.1.0+git87416418-r2
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: b61ccd056eb92cf2c53e375f241398c2
+Size: 1845156
+Filename: hds-ocr-modele-afr_4.1.0+git87416418-r2_all.ipk
+Source: hds-ocr-modele.bb
+Description: Modelul tessdata_fast afr pentru hds-ocr
+OE: hds-ocr-modele
+HomePage: https://hdsatelit.com
+License: Apache-2.0
+Priority: optional
+
+
+Package: hds-ocr-modele-amh
+Version: 4.1.0+git87416418-r2
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: 396dac3635d20c4a1e22bc4a095a3dc5
+Size: 2333232
+Filename: hds-ocr-modele-amh_4.1.0+git87416418-r2_all.ipk
+Source: hds-ocr-modele.bb
+Description: Modelul tessdata_fast amh pentru hds-ocr
+OE: hds-ocr-modele
+HomePage: https://hdsatelit.com
+License: Apache-2.0
+Priority: optional
+
+
+Package: hds-ocr-modele-ara
+Version: 4.1.0+git87416418-r2
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: 2b5237ba09d739f4dc6bc3ba213dfb2b
+Size: 732412
+Filename: hds-ocr-modele-ara_4.1.0+git87416418-r2_all.ipk
+Source: hds-ocr-modele.bb
+Description: Modelul tessdata_fast ara pentru hds-ocr
+OE: hds-ocr-modele
+HomePage: https://hdsatelit.com
+License: Apache-2.0
+Priority: optional
+
+
+Package: hds-ocr-modele-asm
+Version: 4.1.0+git87416418-r2
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: 4ee4e405e7866a2c9e12d8f55ba852eb
+Size: 1481128
+Filename: hds-ocr-modele-asm_4.1.0+git87416418-r2_all.ipk
+Source: hds-ocr-modele.bb
+Description: Modelul tessdata_fast asm pentru hds-ocr
+OE: hds-ocr-modele
+HomePage: https://hdsatelit.com
+License: Apache-2.0
+Priority: optional
+
+
+Package: hds-ocr-modele-aze-cyrl
+Version: 4.1.0+git87416418-r2
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: 421a46cfa9a8d612f5f35ccfe7bb613b
+Size: 1009920
+Filename: hds-ocr-modele-aze-cyrl_4.1.0+git87416418-r2_all.ipk
+Source: hds-ocr-modele.bb
+Description: Modelul tessdata_fast aze_cyrl pentru hds-ocr
+OE: hds-ocr-modele
+HomePage: https://hdsatelit.com
+License: Apache-2.0
+Priority: optional
+
+
+Package: hds-ocr-modele-aze
+Version: 4.1.0+git87416418-r2
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: d7dccd3742255e3d17ff0623871bbba2
+Size: 1676604
+Filename: hds-ocr-modele-aze_4.1.0+git87416418-r2_all.ipk
+Source: hds-ocr-modele.bb
+Description: Modelul tessdata_fast aze pentru hds-ocr
+OE: hds-ocr-modele
+HomePage: https://hdsatelit.com
+License: Apache-2.0
+Priority: optional
+
+
+Package: hds-ocr-modele-bel
+Version: 4.1.0+git87416418-r2
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: 24dce3bd596dabfb0a042ac9830a3fd2
+Size: 1553908
+Filename: hds-ocr-modele-bel_4.1.0+git87416418-r2_all.ipk
+Source: hds-ocr-modele.bb
+Description: Modelul tessdata_fast bel pentru hds-ocr
+OE: hds-ocr-modele
+HomePage: https://hdsatelit.com
+License: Apache-2.0
+Priority: optional
+
+
+Package: hds-ocr-modele-ben
+Version: 4.1.0+git87416418-r2
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: f3880771def4f657af397330362c3f19
+Size: 552952
+Filename: hds-ocr-modele-ben_4.1.0+git87416418-r2_all.ipk
+Source: hds-ocr-modele.bb
+Description: Modelul tessdata_fast ben pentru hds-ocr
+OE: hds-ocr-modele
+HomePage: https://hdsatelit.com
+License: Apache-2.0
+Priority: optional
+
+
+Package: hds-ocr-modele-bod
+Version: 4.1.0+git87416418-r2
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: 1ebf581f5c1efd3537886109c9a2dafc
+Size: 1278766
+Filename: hds-ocr-modele-bod_4.1.0+git87416418-r2_all.ipk
+Source: hds-ocr-modele.bb
+Description: Modelul tessdata_fast bod pentru hds-ocr
+OE: hds-ocr-modele
+HomePage: https://hdsatelit.com
+License: Apache-2.0
+Priority: optional
+
+
+Package: hds-ocr-modele-bos
+Version: 4.1.0+git87416418-r2
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: bfcb1c461fcdd2715d53dd6707b6daf9
+Size: 1181104
+Filename: hds-ocr-modele-bos_4.1.0+git87416418-r2_all.ipk
+Source: hds-ocr-modele.bb
+Description: Modelul tessdata_fast bos pentru hds-ocr
+OE: hds-ocr-modele
+HomePage: https://hdsatelit.com
+License: Apache-2.0
+Priority: optional
+
+
+Package: hds-ocr-modele-bre
+Version: 4.1.0+git87416418-r2
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: 24c99ff2f0f2a16758a1fd94c4ce04aa
+Size: 3374736
+Filename: hds-ocr-modele-bre_4.1.0+git87416418-r2_all.ipk
+Source: hds-ocr-modele.bb
+Description: Modelul tessdata_fast bre pentru hds-ocr
+OE: hds-ocr-modele
+HomePage: https://hdsatelit.com
+License: Apache-2.0
+Priority: optional
+
+
+Package: hds-ocr-modele-bul
+Version: 4.1.0+git87416418-r2
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: 049f5d5ad2066f54ee10da61ab91efc4
+Size: 820560
+Filename: hds-ocr-modele-bul_4.1.0+git87416418-r2_all.ipk
+Source: hds-ocr-modele.bb
+Description: Modelul tessdata_fast bul pentru hds-ocr
+OE: hds-ocr-modele
+HomePage: https://hdsatelit.com
+License: Apache-2.0
+Priority: optional
+
+
+Package: hds-ocr-modele-cat
+Version: 4.1.0+git87416418-r2
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: 599516d8c296c93dc6f587414d793ca1
+Size: 651062
+Filename: hds-ocr-modele-cat_4.1.0+git87416418-r2_all.ipk
+Source: hds-ocr-modele.bb
+Description: Modelul tessdata_fast cat pentru hds-ocr
+OE: hds-ocr-modele
+HomePage: https://hdsatelit.com
+License: Apache-2.0
+Priority: optional
+
+
+Package: hds-ocr-modele-ceb
+Version: 4.1.0+git87416418-r2
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: 6fa0595f347e28fd1fd3d29a21622549
+Size: 497028
+Filename: hds-ocr-modele-ceb_4.1.0+git87416418-r2_all.ipk
+Source: hds-ocr-modele.bb
+Description: Modelul tessdata_fast ceb pentru hds-ocr
+OE: hds-ocr-modele
+HomePage: https://hdsatelit.com
+License: Apache-2.0
+Priority: optional
+
+
+Package: hds-ocr-modele-ces
+Version: 4.1.0+git87416418-r2
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: 378a71a1a85ba65169dd8a10344a5e37
+Size: 1755336
+Filename: hds-ocr-modele-ces_4.1.0+git87416418-r2_all.ipk
+Source: hds-ocr-modele.bb
+Description: Modelul tessdata_fast ces pentru hds-ocr
+OE: hds-ocr-modele
+HomePage: https://hdsatelit.com
+License: Apache-2.0
+Priority: optional
+
+
+Package: hds-ocr-modele-chi-sim-vert
+Version: 4.1.0+git87416418-r2
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: 0912bc18c44178cf4226dc414bc3e3ab
+Size: 1214418
+Filename: hds-ocr-modele-chi-sim-vert_4.1.0+git87416418-r2_all.ipk
+Source: hds-ocr-modele.bb
+Description: Modelul tessdata_fast chi_sim_vert pentru hds-ocr
+OE: hds-ocr-modele
+HomePage: https://hdsatelit.com
+License: Apache-2.0
+Priority: optional
+
+
+Package: hds-ocr-modele-chi-sim
+Version: 4.1.0+git87416418-r2
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: ac86cddabc5689e065ec5a6a8bdc3aa3
+Size: 1712294
+Filename: hds-ocr-modele-chi-sim_4.1.0+git87416418-r2_all.ipk
+Source: hds-ocr-modele.bb
+Description: Modelul tessdata_fast chi_sim pentru hds-ocr
+OE: hds-ocr-modele
+HomePage: https://hdsatelit.com
+License: Apache-2.0
+Priority: optional
+
+
+Package: hds-ocr-modele-chi-tra-vert
+Version: 4.1.0+git87416418-r2
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: bb14d4ae426d2b473944c4ff104752b0
+Size: 1160978
+Filename: hds-ocr-modele-chi-tra-vert_4.1.0+git87416418-r2_all.ipk
+Source: hds-ocr-modele.bb
+Description: Modelul tessdata_fast chi_tra_vert pentru hds-ocr
+OE: hds-ocr-modele
+HomePage: https://hdsatelit.com
+License: Apache-2.0
+Priority: optional
+
+
+Package: hds-ocr-modele-chi-tra
+Version: 4.1.0+git87416418-r2
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: 0104777ad98deeeda09b0b57de1a1b74
+Size: 1650002
+Filename: hds-ocr-modele-chi-tra_4.1.0+git87416418-r2_all.ipk
+Source: hds-ocr-modele.bb
+Description: Modelul tessdata_fast chi_tra pentru hds-ocr
+OE: hds-ocr-modele
+HomePage: https://hdsatelit.com
+License: Apache-2.0
+Priority: optional
+
+
+Package: hds-ocr-modele-chr
+Version: 4.1.0+git87416418-r2
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: 7c052c0a9923c63d895e60c226e85678
+Size: 293008
+Filename: hds-ocr-modele-chr_4.1.0+git87416418-r2_all.ipk
+Source: hds-ocr-modele.bb
+Description: Modelul tessdata_fast chr pentru hds-ocr
+OE: hds-ocr-modele
+HomePage: https://hdsatelit.com
+License: Apache-2.0
+Priority: optional
+
+
+Package: hds-ocr-modele-cos
+Version: 4.1.0+git87416418-r2
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: dc8723fa8f0c0238a3269c0f082bb8ac
+Size: 1394090
+Filename: hds-ocr-modele-cos_4.1.0+git87416418-r2_all.ipk
+Source: hds-ocr-modele.bb
+Description: Modelul tessdata_fast cos pentru hds-ocr
+OE: hds-ocr-modele
+HomePage: https://hdsatelit.com
+License: Apache-2.0
+Priority: optional
+
+
+Package: hds-ocr-modele-cym
+Version: 4.1.0+git87416418-r2
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: a3dc450542ce3d85286378a87c8b68c9
+Size: 1374582
+Filename: hds-ocr-modele-cym_4.1.0+git87416418-r2_all.ipk
+Source: hds-ocr-modele.bb
+Description: Modelul tessdata_fast cym pentru hds-ocr
+OE: hds-ocr-modele
+HomePage: https://hdsatelit.com
+License: Apache-2.0
+Priority: optional
+
+
+Package: hds-ocr-modele-dan
+Version: 4.1.0+git87416418-r2
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: 26dd4a211f3939c7cbe61b964e05de35
+Size: 1263666
+Filename: hds-ocr-modele-dan_4.1.0+git87416418-r2_all.ipk
+Source: hds-ocr-modele.bb
+Description: Modelul tessdata_fast dan pentru hds-ocr
+OE: hds-ocr-modele
+HomePage: https://hdsatelit.com
+License: Apache-2.0
+Priority: optional
+
+
+Package: hds-ocr-modele-deu-latf
+Version: 4.1.0+git87416418-r2
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: f839ca00fa167719a1759f9b5f6c7d77
+Size: 3319996
+Filename: hds-ocr-modele-deu-latf_4.1.0+git87416418-r2_all.ipk
+Source: hds-ocr-modele.bb
+Description: Modelul tessdata_fast deu_latf pentru hds-ocr
+OE: hds-ocr-modele
+HomePage: https://hdsatelit.com
+License: Apache-2.0
+Priority: optional
+
+
+Package: hds-ocr-modele-deu
+Version: 4.1.0+git87416418-r2
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: 698e03af02a24e320e5dd31ae5dbd1bf
+Size: 854050
+Filename: hds-ocr-modele-deu_4.1.0+git87416418-r2_all.ipk
+Source: hds-ocr-modele.bb
+Description: Modelul tessdata_fast deu pentru hds-ocr
+OE: hds-ocr-modele
+HomePage: https://hdsatelit.com
+License: Apache-2.0
+Priority: optional
+
+
+Package: hds-ocr-modele-div
+Version: 4.1.0+git87416418-r2
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: f212542e58386dac3b51bfbd8068d74f
+Size: 906116
+Filename: hds-ocr-modele-div_4.1.0+git87416418-r2_all.ipk
+Source: hds-ocr-modele.bb
+Description: Modelul tessdata_fast div pentru hds-ocr
+OE: hds-ocr-modele
+HomePage: https://hdsatelit.com
+License: Apache-2.0
+Priority: optional
+
+
+Package: hds-ocr-modele-dzo
+Version: 4.1.0+git87416418-r2
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: a41abf977365f478ef9ddcbb368fa425
+Size: 391894
+Filename: hds-ocr-modele-dzo_4.1.0+git87416418-r2_all.ipk
+Source: hds-ocr-modele.bb
+Description: Modelul tessdata_fast dzo pentru hds-ocr
+OE: hds-ocr-modele
+HomePage: https://hdsatelit.com
+License: Apache-2.0
+Priority: optional
+
+
+Package: hds-ocr-modele-ell
+Version: 4.1.0+git87416418-r2
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: 9c34906d0a5b889b2f08c4a5f64ab1c7
+Size: 716166
+Filename: hds-ocr-modele-ell_4.1.0+git87416418-r2_all.ipk
+Source: hds-ocr-modele.bb
+Description: Modelul tessdata_fast ell pentru hds-ocr
+OE: hds-ocr-modele
+HomePage: https://hdsatelit.com
+License: Apache-2.0
+Priority: optional
+
+
+Package: hds-ocr-modele-eng
+Version: 4.1.0+git87416418-r2
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: 695e6fef3829f51404f6216a88b5f39c
+Size: 1973708
+Filename: hds-ocr-modele-eng_4.1.0+git87416418-r2_all.ipk
+Source: hds-ocr-modele.bb
+Description: Modelul tessdata_fast eng pentru hds-ocr
+OE: hds-ocr-modele
+HomePage: https://hdsatelit.com
+License: Apache-2.0
+Priority: optional
+
+
+Package: hds-ocr-modele-enm
+Version: 4.1.0+git87416418-r2
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: 0563743c08c245474c54d3bcc8723cbd
+Size: 2003784
+Filename: hds-ocr-modele-enm_4.1.0+git87416418-r2_all.ipk
+Source: hds-ocr-modele.bb
+Description: Modelul tessdata_fast enm pentru hds-ocr
+OE: hds-ocr-modele
+HomePage: https://hdsatelit.com
+License: Apache-2.0
+Priority: optional
+
+
+Package: hds-ocr-modele-epo
+Version: 4.1.0+git87416418-r2
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: 0a3a074288ecd0b96d6e5c39c263f0a1
+Size: 2158498
+Filename: hds-ocr-modele-epo_4.1.0+git87416418-r2_all.ipk
+Source: hds-ocr-modele.bb
+Description: Modelul tessdata_fast epo pentru hds-ocr
+OE: hds-ocr-modele
+HomePage: https://hdsatelit.com
+License: Apache-2.0
+Priority: optional
+
+
+Package: hds-ocr-modele-equ
+Version: 4.1.0+git87416418-r2
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: 625f20403743b676a1bc0b12af94bc03
+Size: 848100
+Filename: hds-ocr-modele-equ_4.1.0+git87416418-r2_all.ipk
+Source: hds-ocr-modele.bb
+Description: Modelul tessdata_fast equ pentru hds-ocr
+OE: hds-ocr-modele
+HomePage: https://hdsatelit.com
+License: Apache-2.0
+Priority: optional
+
+
+Package: hds-ocr-modele-est
+Version: 4.1.0+git87416418-r2
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: f1edd7b2aa4f4a66e70298de81f3a980
+Size: 2037630
+Filename: hds-ocr-modele-est_4.1.0+git87416418-r2_all.ipk
+Source: hds-ocr-modele.bb
+Description: Modelul tessdata_fast est pentru hds-ocr
+OE: hds-ocr-modele
+HomePage: https://hdsatelit.com
+License: Apache-2.0
+Priority: optional
+
+
+Package: hds-ocr-modele-eus
+Version: 4.1.0+git87416418-r2
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: 2e7f19af32d336d643c59bdd80a3348c
+Size: 2272380
+Filename: hds-ocr-modele-eus_4.1.0+git87416418-r2_all.ipk
+Source: hds-ocr-modele.bb
+Description: Modelul tessdata_fast eus pentru hds-ocr
+OE: hds-ocr-modele
+HomePage: https://hdsatelit.com
+License: Apache-2.0
+Priority: optional
+
+
+Package: hds-ocr-modele-fao
+Version: 4.1.0+git87416418-r2
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: ab98710936700169825498fa9e666932
+Size: 1928468
+Filename: hds-ocr-modele-fao_4.1.0+git87416418-r2_all.ipk
+Source: hds-ocr-modele.bb
+Description: Modelul tessdata_fast fao pentru hds-ocr
+OE: hds-ocr-modele
+HomePage: https://hdsatelit.com
+License: Apache-2.0
+Priority: optional
+
+
+Package: hds-ocr-modele-fas
+Version: 4.1.0+git87416418-r2
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: c9a94e728c7723714b184a8881f64cf4
+Size: 309686
+Filename: hds-ocr-modele-fas_4.1.0+git87416418-r2_all.ipk
+Source: hds-ocr-modele.bb
+Description: Modelul tessdata_fast fas pentru hds-ocr
+OE: hds-ocr-modele
+HomePage: https://hdsatelit.com
+License: Apache-2.0
+Priority: optional
+
+
+Package: hds-ocr-modele-fil
+Version: 4.1.0+git87416418-r2
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: 10274d80c4a5827acdde5d6d2bac57d4
+Size: 911330
+Filename: hds-ocr-modele-fil_4.1.0+git87416418-r2_all.ipk
+Source: hds-ocr-modele.bb
+Description: Modelul tessdata_fast fil pentru hds-ocr
+OE: hds-ocr-modele
+HomePage: https://hdsatelit.com
+License: Apache-2.0
+Priority: optional
+
+
+Package: hds-ocr-modele-fin
+Version: 4.1.0+git87416418-r2
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: 4ccf774b00ec95bab69998d853006171
+Size: 3796490
+Filename: hds-ocr-modele-fin_4.1.0+git87416418-r2_all.ipk
+Source: hds-ocr-modele.bb
+Description: Modelul tessdata_fast fin pentru hds-ocr
+OE: hds-ocr-modele
+HomePage: https://hdsatelit.com
+License: Apache-2.0
+Priority: optional
+
+
+Package: hds-ocr-modele-fra
+Version: 4.1.0+git87416418-r2
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: 121fb18fe7f1c1ee3e5832455bdf799b
+Size: 611210
+Filename: hds-ocr-modele-fra_4.1.0+git87416418-r2_all.ipk
+Source: hds-ocr-modele.bb
+Description: Modelul tessdata_fast fra pentru hds-ocr
+OE: hds-ocr-modele
+HomePage: https://hdsatelit.com
+License: Apache-2.0
+Priority: optional
+
+
+Package: hds-ocr-modele-frk
+Version: 4.1.0+git87416418-r2
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: 0498d5cfab24cbc8000a1581a4fd6ba6
+Size: 3319982
+Filename: hds-ocr-modele-frk_4.1.0+git87416418-r2_all.ipk
+Source: hds-ocr-modele.bb
+Description: Modelul tessdata_fast frk pentru hds-ocr
+OE: hds-ocr-modele
+HomePage: https://hdsatelit.com
+License: Apache-2.0
+Priority: optional
+
+
+Package: hds-ocr-modele-frm
+Version: 4.1.0+git87416418-r2
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: b5af5092390068f06eb19b80dedda397
+Size: 1006650
+Filename: hds-ocr-modele-frm_4.1.0+git87416418-r2_all.ipk
+Source: hds-ocr-modele.bb
+Description: Modelul tessdata_fast frm pentru hds-ocr
+OE: hds-ocr-modele
+HomePage: https://hdsatelit.com
+License: Apache-2.0
+Priority: optional
+
+
+Package: hds-ocr-modele-fry
+Version: 4.1.0+git87416418-r2
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: ee8a23292f3d2ec911daf5cc61e79f0a
+Size: 1268078
+Filename: hds-ocr-modele-fry_4.1.0+git87416418-r2_all.ipk
+Source: hds-ocr-modele.bb
+Description: Modelul tessdata_fast fry pentru hds-ocr
+OE: hds-ocr-modele
+HomePage: https://hdsatelit.com
+License: Apache-2.0
+Priority: optional
+
+
+Package: hds-ocr-modele-gla
+Version: 4.1.0+git87416418-r2
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: 7fac3ac06f4ae7ff2819df5e2879017e
+Size: 1755766
+Filename: hds-ocr-modele-gla_4.1.0+git87416418-r2_all.ipk
+Source: hds-ocr-modele.bb
+Description: Modelul tessdata_fast gla pentru hds-ocr
+OE: hds-ocr-modele
+HomePage: https://hdsatelit.com
+License: Apache-2.0
+Priority: optional
+
+
+Package: hds-ocr-modele-gle
+Version: 4.1.0+git87416418-r2
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: 6305c4ac4a6e77abd22aa6b44d964bb3
+Size: 688048
+Filename: hds-ocr-modele-gle_4.1.0+git87416418-r2_all.ipk
+Source: hds-ocr-modele.bb
+Description: Modelul tessdata_fast gle pentru hds-ocr
+OE: hds-ocr-modele
+HomePage: https://hdsatelit.com
+License: Apache-2.0
+Priority: optional
+
+
+Package: hds-ocr-modele-glg
+Version: 4.1.0+git87416418-r2
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: 890ada46cf0cb03c140d23b8d58e6ffb
+Size: 1757648
+Filename: hds-ocr-modele-glg_4.1.0+git87416418-r2_all.ipk
+Source: hds-ocr-modele.bb
+Description: Modelul tessdata_fast glg pentru hds-ocr
+OE: hds-ocr-modele
+HomePage: https://hdsatelit.com
+License: Apache-2.0
+Priority: optional
+
+
+Package: hds-ocr-modele-grc
+Version: 4.1.0+git87416418-r2
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: b9e6368b055929977ae60114b4d8b225
+Size: 1108280
+Filename: hds-ocr-modele-grc_4.1.0+git87416418-r2_all.ipk
+Source: hds-ocr-modele.bb
+Description: Modelul tessdata_fast grc pentru hds-ocr
+OE: hds-ocr-modele
+HomePage: https://hdsatelit.com
+License: Apache-2.0
+Priority: optional
+
+
+Package: hds-ocr-modele-guj
+Version: 4.1.0+git87416418-r2
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: d7bd6dd4d43e140d4a10eb24a67d5433
+Size: 751918
+Filename: hds-ocr-modele-guj_4.1.0+git87416418-r2_all.ipk
+Source: hds-ocr-modele.bb
+Description: Modelul tessdata_fast guj pentru hds-ocr
+OE: hds-ocr-modele
+HomePage: https://hdsatelit.com
+License: Apache-2.0
+Priority: optional
+
+
+Package: hds-ocr-modele-hat
+Version: 4.1.0+git87416418-r2
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: 86505a511c7a5286364e7cc635d0fd3f
+Size: 1526098
+Filename: hds-ocr-modele-hat_4.1.0+git87416418-r2_all.ipk
+Source: hds-ocr-modele.bb
+Description: Modelul tessdata_fast hat pentru hds-ocr
+OE: hds-ocr-modele
+HomePage: https://hdsatelit.com
+License: Apache-2.0
+Priority: optional
+
+
+Package: hds-ocr-modele-heb
+Version: 4.1.0+git87416418-r2
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: 143bd4e6b55ab6b368914c31ecd5162f
+Size: 489682
+Filename: hds-ocr-modele-heb_4.1.0+git87416418-r2_all.ipk
+Source: hds-ocr-modele.bb
+Description: Modelul tessdata_fast heb pentru hds-ocr
+OE: hds-ocr-modele
+HomePage: https://hdsatelit.com
+License: Apache-2.0
+Priority: optional
+
+
+Package: hds-ocr-modele-hin
+Version: 4.1.0+git87416418-r2
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: 0de4ae4f7eeea7614b3f8ccd45d72c46
+Size: 922382
+Filename: hds-ocr-modele-hin_4.1.0+git87416418-r2_all.ipk
+Source: hds-ocr-modele.bb
+Description: Modelul tessdata_fast hin pentru hds-ocr
+OE: hds-ocr-modele
+HomePage: https://hdsatelit.com
+License: Apache-2.0
+Priority: optional
+
+
+Package: hds-ocr-modele-hrv
+Version: 4.1.0+git87416418-r2
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: 3d2bf1e2c5be96233f9dcadd9aa1b85c
+Size: 1820330
+Filename: hds-ocr-modele-hrv_4.1.0+git87416418-r2_all.ipk
+Source: hds-ocr-modele.bb
+Description: Modelul tessdata_fast hrv pentru hds-ocr
+OE: hds-ocr-modele
+HomePage: https://hdsatelit.com
+License: Apache-2.0
+Priority: optional
+
+
+Package: hds-ocr-modele-hun
+Version: 4.1.0+git87416418-r2
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: 2cb0d0c6f41e9a835591a07ca9e7db16
+Size: 2376696
+Filename: hds-ocr-modele-hun_4.1.0+git87416418-r2_all.ipk
+Source: hds-ocr-modele.bb
+Description: Modelul tessdata_fast hun pentru hds-ocr
+OE: hds-ocr-modele
+HomePage: https://hdsatelit.com
+License: Apache-2.0
+Priority: optional
+
+
+Package: hds-ocr-modele-hye
+Version: 4.1.0+git87416418-r2
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: d776ed1d9d7735ff2c66fad012cc5b16
+Size: 1523764
+Filename: hds-ocr-modele-hye_4.1.0+git87416418-r2_all.ipk
+Source: hds-ocr-modele.bb
+Description: Modelul tessdata_fast hye pentru hds-ocr
+OE: hds-ocr-modele
+HomePage: https://hdsatelit.com
+License: Apache-2.0
+Priority: optional
+
+
+Package: hds-ocr-modele-iku
+Version: 4.1.0+git87416418-r2
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: acdfd678006daa4602471f65503ac889
+Size: 1435466
+Filename: hds-ocr-modele-iku_4.1.0+git87416418-r2_all.ipk
+Source: hds-ocr-modele.bb
+Description: Modelul tessdata_fast iku pentru hds-ocr
+OE: hds-ocr-modele
+HomePage: https://hdsatelit.com
+License: Apache-2.0
+Priority: optional
+
+
+Package: hds-ocr-modele-ind
+Version: 4.1.0+git87416418-r2
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: cca2b55f9322814f75d07b1639bc9792
+Size: 611756
+Filename: hds-ocr-modele-ind_4.1.0+git87416418-r2_all.ipk
+Source: hds-ocr-modele.bb
+Description: Modelul tessdata_fast ind pentru hds-ocr
+OE: hds-ocr-modele
+HomePage: https://hdsatelit.com
+License: Apache-2.0
+Priority: optional
+
+
+Package: hds-ocr-modele-isl
+Version: 4.1.0+git87416418-r2
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: fc206cb204e09a0cdc868999e9a8372b
+Size: 1118314
+Filename: hds-ocr-modele-isl_4.1.0+git87416418-r2_all.ipk
+Source: hds-ocr-modele.bb
+Description: Modelul tessdata_fast isl pentru hds-ocr
+OE: hds-ocr-modele
+HomePage: https://hdsatelit.com
+License: Apache-2.0
+Priority: optional
+
+
+Package: hds-ocr-modele-ita-old
+Version: 4.1.0+git87416418-r2
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: 37e1ade4cb496a4adafb1ffd4a2dd488
+Size: 1801494
+Filename: hds-ocr-modele-ita-old_4.1.0+git87416418-r2_all.ipk
+Source: hds-ocr-modele.bb
+Description: Modelul tessdata_fast ita_old pentru hds-ocr
+OE: hds-ocr-modele
+HomePage: https://hdsatelit.com
+License: Apache-2.0
+Priority: optional
+
+
+Package: hds-ocr-modele-ita
+Version: 4.1.0+git87416418-r2
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: bc00b11ff6d3717f480a01f236662a3c
+Size: 1294328
+Filename: hds-ocr-modele-ita_4.1.0+git87416418-r2_all.ipk
+Source: hds-ocr-modele.bb
+Description: Modelul tessdata_fast ita pentru hds-ocr
+OE: hds-ocr-modele
+HomePage: https://hdsatelit.com
+License: Apache-2.0
+Priority: optional
+
+
+Package: hds-ocr-modele-jav
+Version: 4.1.0+git87416418-r2
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: 3e955597c470bf094d0fd9351572d433
+Size: 1658430
+Filename: hds-ocr-modele-jav_4.1.0+git87416418-r2_all.ipk
+Source: hds-ocr-modele.bb
+Description: Modelul tessdata_fast jav pentru hds-ocr
+OE: hds-ocr-modele
+HomePage: https://hdsatelit.com
+License: Apache-2.0
+Priority: optional
+
+
+Package: hds-ocr-modele-jpn-vert
+Version: 4.1.0+git87416418-r2
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: caf452e7edc339e7b5226035fffc048c
+Size: 2012216
+Filename: hds-ocr-modele-jpn-vert_4.1.0+git87416418-r2_all.ipk
+Source: hds-ocr-modele.bb
+Description: Modelul tessdata_fast jpn_vert pentru hds-ocr
+OE: hds-ocr-modele
+HomePage: https://hdsatelit.com
+License: Apache-2.0
+Priority: optional
+
+
+Package: hds-ocr-modele-jpn
+Version: 4.1.0+git87416418-r2
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: c1eb4d12f0c43c46c484e114351af6a6
+Size: 1514260
+Filename: hds-ocr-modele-jpn_4.1.0+git87416418-r2_all.ipk
+Source: hds-ocr-modele.bb
+Description: Modelul tessdata_fast jpn pentru hds-ocr
+OE: hds-ocr-modele
+HomePage: https://hdsatelit.com
+License: Apache-2.0
+Priority: optional
+
+
+Package: hds-ocr-modele-kan
+Version: 4.1.0+git87416418-r2
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: 599769267167392fe2adb5d1dfe48f89
+Size: 1924776
+Filename: hds-ocr-modele-kan_4.1.0+git87416418-r2_all.ipk
+Source: hds-ocr-modele.bb
+Description: Modelul tessdata_fast kan pentru hds-ocr
+OE: hds-ocr-modele
+HomePage: https://hdsatelit.com
+License: Apache-2.0
+Priority: optional
+
+
+Package: hds-ocr-modele-kat-old
+Version: 4.1.0+git87416418-r2
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: 590e2ab56265ccc35add98a3370fb5f5
+Size: 379712
+Filename: hds-ocr-modele-kat-old_4.1.0+git87416418-r2_all.ipk
+Source: hds-ocr-modele.bb
+Description: Modelul tessdata_fast kat_old pentru hds-ocr
+OE: hds-ocr-modele
+HomePage: https://hdsatelit.com
+License: Apache-2.0
+Priority: optional
+
+
+Package: hds-ocr-modele-kat
+Version: 4.1.0+git87416418-r2
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: c36ab0d459edf72391960308f74b48a8
+Size: 1119578
+Filename: hds-ocr-modele-kat_4.1.0+git87416418-r2_all.ipk
+Source: hds-ocr-modele.bb
+Description: Modelul tessdata_fast kat pentru hds-ocr
+OE: hds-ocr-modele
+HomePage: https://hdsatelit.com
+License: Apache-2.0
+Priority: optional
+
+
+Package: hds-ocr-modele-kaz
+Version: 4.1.0+git87416418-r2
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: 3a6e5d857e63a4c536a54ea67196e043
+Size: 2151862
+Filename: hds-ocr-modele-kaz_4.1.0+git87416418-r2_all.ipk
+Source: hds-ocr-modele.bb
+Description: Modelul tessdata_fast kaz pentru hds-ocr
+OE: hds-ocr-modele
+HomePage: https://hdsatelit.com
+License: Apache-2.0
+Priority: optional
+
+
+Package: hds-ocr-modele-khm
+Version: 4.1.0+git87416418-r2
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: b8da977d760e9767a7329ee36523c5d0
+Size: 1076074
+Filename: hds-ocr-modele-khm_4.1.0+git87416418-r2_all.ipk
+Source: hds-ocr-modele.bb
+Description: Modelul tessdata_fast khm pentru hds-ocr
+OE: hds-ocr-modele
+HomePage: https://hdsatelit.com
+License: Apache-2.0
+Priority: optional
+
+
+Package: hds-ocr-modele-kir
+Version: 4.1.0+git87416418-r2
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: 3f4702e217f78ed0f094fd504d953a74
+Size: 4335794
+Filename: hds-ocr-modele-kir_4.1.0+git87416418-r2_all.ipk
+Source: hds-ocr-modele.bb
+Description: Modelul tessdata_fast kir pentru hds-ocr
+OE: hds-ocr-modele
+HomePage: https://hdsatelit.com
+License: Apache-2.0
+Priority: optional
+
+
+Package: hds-ocr-modele-kmr
+Version: 4.1.0+git87416418-r2
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: 32bb8fddf9a62fd42f5c0d9151378e5d
+Size: 1927538
+Filename: hds-ocr-modele-kmr_4.1.0+git87416418-r2_all.ipk
+Source: hds-ocr-modele.bb
+Description: Modelul tessdata_fast kmr pentru hds-ocr
+OE: hds-ocr-modele
+HomePage: https://hdsatelit.com
+License: Apache-2.0
+Priority: optional
+
+
+Package: hds-ocr-modele-kor-vert
+Version: 4.1.0+git87416418-r2
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: d12b817ff813e40ae2ba08733a2614de
+Size: 602674
+Filename: hds-ocr-modele-kor-vert_4.1.0+git87416418-r2_all.ipk
+Source: hds-ocr-modele.bb
+Description: Modelul tessdata_fast kor_vert pentru hds-ocr
+OE: hds-ocr-modele
+HomePage: https://hdsatelit.com
+License: Apache-2.0
+Priority: optional
+
+
+Package: hds-ocr-modele-kor
+Version: 4.1.0+git87416418-r2
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: 1481bddac272124ad50a7ee498e30626
+Size: 1107374
+Filename: hds-ocr-modele-kor_4.1.0+git87416418-r2_all.ipk
+Source: hds-ocr-modele.bb
+Description: Modelul tessdata_fast kor pentru hds-ocr
+OE: hds-ocr-modele
+HomePage: https://hdsatelit.com
+License: Apache-2.0
+Priority: optional
+
+
+Package: hds-ocr-modele-lao
+Version: 4.1.0+git87416418-r2
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: b906f1f0e901897fb831b21a85ef3250
+Size: 3048816
+Filename: hds-ocr-modele-lao_4.1.0+git87416418-r2_all.ipk
+Source: hds-ocr-modele.bb
+Description: Modelul tessdata_fast lao pentru hds-ocr
+OE: hds-ocr-modele
+HomePage: https://hdsatelit.com
+License: Apache-2.0
+Priority: optional
+
+
+Package: hds-ocr-modele-lat
+Version: 4.1.0+git87416418-r2
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: 530f44bf313e1fde6d83520ee10ecbc6
+Size: 1755152
+Filename: hds-ocr-modele-lat_4.1.0+git87416418-r2_all.ipk
+Source: hds-ocr-modele.bb
+Description: Modelul tessdata_fast lat pentru hds-ocr
+OE: hds-ocr-modele
+HomePage: https://hdsatelit.com
+License: Apache-2.0
+Priority: optional
+
+
+Package: hds-ocr-modele-lav
+Version: 4.1.0+git87416418-r2
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: f86fe0e83e2a8266ee0fb64038524df3
+Size: 1235758
+Filename: hds-ocr-modele-lav_4.1.0+git87416418-r2_all.ipk
+Source: hds-ocr-modele.bb
+Description: Modelul tessdata_fast lav pentru hds-ocr
+OE: hds-ocr-modele
+HomePage: https://hdsatelit.com
+License: Apache-2.0
+Priority: optional
+
+
+Package: hds-ocr-modele-lista
+Version: 4.1.0+git87416418-r2
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: f2186e9dff21f07085e2182bb18062f1
+Size: 11740
+Filename: hds-ocr-modele-lista_4.1.0+git87416418-r2_all.ipk
+Source: hds-ocr-modele.bb
+Description: Lista modelelor OCR care se descarca la cerere (marimea, sha256) si licenta lor
+OE: hds-ocr-modele
+HomePage: https://hdsatelit.com
+License: Apache-2.0
+Priority: optional
+
+
+Package: hds-ocr-modele-lit
+Version: 4.1.0+git87416418-r2
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: a0f7d8ed79f2c0fbe4bde88228bc0513
+Size: 1434582
+Filename: hds-ocr-modele-lit_4.1.0+git87416418-r2_all.ipk
+Source: hds-ocr-modele.bb
+Description: Modelul tessdata_fast lit pentru hds-ocr
+OE: hds-ocr-modele
+HomePage: https://hdsatelit.com
+License: Apache-2.0
+Priority: optional
+
+
+Package: hds-ocr-modele-ltz
+Version: 4.1.0+git87416418-r2
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: 1e3d50b0c585909c5f1e444f1429ddb5
+Size: 1828470
+Filename: hds-ocr-modele-ltz_4.1.0+git87416418-r2_all.ipk
+Source: hds-ocr-modele.bb
+Description: Modelul tessdata_fast ltz pentru hds-ocr
+OE: hds-ocr-modele
+HomePage: https://hdsatelit.com
+License: Apache-2.0
+Priority: optional
+
+
+Package: hds-ocr-modele-mal
+Version: 4.1.0+git87416418-r2
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: 0b9bb3d6bc23d9c319d68416a47f4d75
+Size: 2208908
+Filename: hds-ocr-modele-mal_4.1.0+git87416418-r2_all.ipk
+Source: hds-ocr-modele.bb
+Description: Modelul tessdata_fast mal pentru hds-ocr
+OE: hds-ocr-modele
+HomePage: https://hdsatelit.com
+License: Apache-2.0
+Priority: optional
+
+
+Package: hds-ocr-modele-mar
+Version: 4.1.0+git87416418-r2
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: 6d0e2ce8f641012fa1ea88c6c2266ad2
+Size: 1024330
+Filename: hds-ocr-modele-mar_4.1.0+git87416418-r2_all.ipk
+Source: hds-ocr-modele.bb
+Description: Modelul tessdata_fast mar pentru hds-ocr
+OE: hds-ocr-modele
+HomePage: https://hdsatelit.com
+License: Apache-2.0
+Priority: optional
+
+
+Package: hds-ocr-modele-mkd
+Version: 4.1.0+git87416418-r2
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: 3ff94f3759943e4008982179f508beb9
+Size: 836930
+Filename: hds-ocr-modele-mkd_4.1.0+git87416418-r2_all.ipk
+Source: hds-ocr-modele.bb
+Description: Modelul tessdata_fast mkd pentru hds-ocr
+OE: hds-ocr-modele
+HomePage: https://hdsatelit.com
+License: Apache-2.0
+Priority: optional
+
+
+Package: hds-ocr-modele-mlt
+Version: 4.1.0+git87416418-r2
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: a8bb343cda919b06d3981a40359c90e2
+Size: 1168494
+Filename: hds-ocr-modele-mlt_4.1.0+git87416418-r2_all.ipk
+Source: hds-ocr-modele.bb
+Description: Modelul tessdata_fast mlt pentru hds-ocr
+OE: hds-ocr-modele
+HomePage: https://hdsatelit.com
+License: Apache-2.0
+Priority: optional
+
+
+Package: hds-ocr-modele-mon
+Version: 4.1.0+git87416418-r2
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: 623336c7f0d42ecb3fadfcee8deb6114
+Size: 1328216
+Filename: hds-ocr-modele-mon_4.1.0+git87416418-r2_all.ipk
+Source: hds-ocr-modele.bb
+Description: Modelul tessdata_fast mon pentru hds-ocr
+OE: hds-ocr-modele
+HomePage: https://hdsatelit.com
+License: Apache-2.0
+Priority: optional
+
+
+Package: hds-ocr-modele-mri
+Version: 4.1.0+git87416418-r2
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: 48fc29efb6550b049724282599bd0d5b
+Size: 553182
+Filename: hds-ocr-modele-mri_4.1.0+git87416418-r2_all.ipk
+Source: hds-ocr-modele.bb
+Description: Modelul tessdata_fast mri pentru hds-ocr
+OE: hds-ocr-modele
+HomePage: https://hdsatelit.com
+License: Apache-2.0
+Priority: optional
+
+
+Package: hds-ocr-modele-msa
+Version: 4.1.0+git87416418-r2
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: 0f5b2221835bb40bd3dd2969cdfa940f
+Size: 1186294
+Filename: hds-ocr-modele-msa_4.1.0+git87416418-r2_all.ipk
+Source: hds-ocr-modele.bb
+Description: Modelul tessdata_fast msa pentru hds-ocr
+OE: hds-ocr-modele
+HomePage: https://hdsatelit.com
+License: Apache-2.0
+Priority: optional
+
+
+Package: hds-ocr-modele-mya
+Version: 4.1.0+git87416418-r2
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: cddccba5fbd8b657dbffee9e2752a60f
+Size: 2678024
+Filename: hds-ocr-modele-mya_4.1.0+git87416418-r2_all.ipk
+Source: hds-ocr-modele.bb
+Description: Modelul tessdata_fast mya pentru hds-ocr
+OE: hds-ocr-modele
+HomePage: https://hdsatelit.com
+License: Apache-2.0
+Priority: optional
+
+
+Package: hds-ocr-modele-nep
+Version: 4.1.0+git87416418-r2
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: 0c3657e5b5d8b865312c18e6d4e29ef9
+Size: 540832
+Filename: hds-ocr-modele-nep_4.1.0+git87416418-r2_all.ipk
+Source: hds-ocr-modele.bb
+Description: Modelul tessdata_fast nep pentru hds-ocr
+OE: hds-ocr-modele
+HomePage: https://hdsatelit.com
+License: Apache-2.0
+Priority: optional
+
+
+Package: hds-ocr-modele-nld
+Version: 4.1.0+git87416418-r2
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: cb79662346ff1db273744d4cb2b8e804
+Size: 2930040
+Filename: hds-ocr-modele-nld_4.1.0+git87416418-r2_all.ipk
+Source: hds-ocr-modele.bb
+Description: Modelul tessdata_fast nld pentru hds-ocr
+OE: hds-ocr-modele
+HomePage: https://hdsatelit.com
+License: Apache-2.0
+Priority: optional
+
+
+Package: hds-ocr-modele-nor
+Version: 4.1.0+git87416418-r2
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: 7a417160abb0cbb8b3f701d96e89b03b
+Size: 2026314
+Filename: hds-ocr-modele-nor_4.1.0+git87416418-r2_all.ipk
+Source: hds-ocr-modele.bb
+Description: Modelul tessdata_fast nor pentru hds-ocr
+OE: hds-ocr-modele
+HomePage: https://hdsatelit.com
+License: Apache-2.0
+Priority: optional
+
+
+Package: hds-ocr-modele-oci
+Version: 4.1.0+git87416418-r2
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: 77ed9c90c46548468759663c5a1bc198
+Size: 3163936
+Filename: hds-ocr-modele-oci_4.1.0+git87416418-r2_all.ipk
+Source: hds-ocr-modele.bb
+Description: Modelul tessdata_fast oci pentru hds-ocr
+OE: hds-ocr-modele
+HomePage: https://hdsatelit.com
+License: Apache-2.0
+Priority: optional
+
+
+Package: hds-ocr-modele-ori
+Version: 4.1.0+git87416418-r2
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: a72af3d515abcbd8a655616b3b8ae7c2
+Size: 1071298
+Filename: hds-ocr-modele-ori_4.1.0+git87416418-r2_all.ipk
+Source: hds-ocr-modele.bb
+Description: Modelul tessdata_fast ori pentru hds-ocr
+OE: hds-ocr-modele
+HomePage: https://hdsatelit.com
+License: Apache-2.0
+Priority: optional
+
+
+Package: hds-ocr-modele-osd
+Version: 4.1.0+git87416418-r2
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: 71421ae0d7dc808a2e5982e337e70762
+Size: 4380202
+Filename: hds-ocr-modele-osd_4.1.0+git87416418-r2_all.ipk
+Source: hds-ocr-modele.bb
+Description: Modelul tessdata_fast osd pentru hds-ocr
+OE: hds-ocr-modele
+HomePage: https://hdsatelit.com
+License: Apache-2.0
+Priority: optional
+
+
+Package: hds-ocr-modele-pan
+Version: 4.1.0+git87416418-r2
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: 93b53f092404854070f07b90f3a4bbaf
+Size: 337738
+Filename: hds-ocr-modele-pan_4.1.0+git87416418-r2_all.ipk
+Source: hds-ocr-modele.bb
+Description: Modelul tessdata_fast pan pentru hds-ocr
+OE: hds-ocr-modele
+HomePage: https://hdsatelit.com
+License: Apache-2.0
+Priority: optional
+
+
+Package: hds-ocr-modele-pol
+Version: 4.1.0+git87416418-r2
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: fea1fe7152439f843c4398b635da1777
+Size: 2068852
+Filename: hds-ocr-modele-pol_4.1.0+git87416418-r2_all.ipk
+Source: hds-ocr-modele.bb
+Description: Modelul tessdata_fast pol pentru hds-ocr
+OE: hds-ocr-modele
+HomePage: https://hdsatelit.com
+License: Apache-2.0
+Priority: optional
+
+
+Package: hds-ocr-modele-por
+Version: 4.1.0+git87416418-r2
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: a30a4e7764e6a0662c9e828e19b89301
+Size: 1012850
+Filename: hds-ocr-modele-por_4.1.0+git87416418-r2_all.ipk
+Source: hds-ocr-modele.bb
+Description: Modelul tessdata_fast por pentru hds-ocr
+OE: hds-ocr-modele
+HomePage: https://hdsatelit.com
+License: Apache-2.0
+Priority: optional
+
+
+Package: hds-ocr-modele-pus
+Version: 4.1.0+git87416418-r2
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: 7e72454ac999a67572c901801523326d
+Size: 1432940
+Filename: hds-ocr-modele-pus_4.1.0+git87416418-r2_all.ipk
+Source: hds-ocr-modele.bb
+Description: Modelul tessdata_fast pus pentru hds-ocr
+OE: hds-ocr-modele
+HomePage: https://hdsatelit.com
+License: Apache-2.0
+Priority: optional
+
+
+Package: hds-ocr-modele-que
+Version: 4.1.0+git87416418-r2
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: 521738fb2057b6bc2e28709f21b8b048
+Size: 2586370
+Filename: hds-ocr-modele-que_4.1.0+git87416418-r2_all.ipk
+Source: hds-ocr-modele.bb
+Description: Modelul tessdata_fast que pentru hds-ocr
+OE: hds-ocr-modele
+HomePage: https://hdsatelit.com
+License: Apache-2.0
+Priority: optional
+
+
+Package: hds-ocr-modele-ron
+Version: 4.1.0+git87416418-r2
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: c77b63316d1be590415ec39220b57434
+Size: 1107794
+Filename: hds-ocr-modele-ron_4.1.0+git87416418-r2_all.ipk
+Source: hds-ocr-modele.bb
+Description: Modelul tessdata_fast ron pentru hds-ocr
+OE: hds-ocr-modele
+HomePage: https://hdsatelit.com
+License: Apache-2.0
+Priority: optional
+
+
+Package: hds-ocr-modele-rus
+Version: 4.1.0+git87416418-r2
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: 60b1ad2b27d961175767eef68589d760
+Size: 1650372
+Filename: hds-ocr-modele-rus_4.1.0+git87416418-r2_all.ipk
+Source: hds-ocr-modele.bb
+Description: Modelul tessdata_fast rus pentru hds-ocr
+OE: hds-ocr-modele
+HomePage: https://hdsatelit.com
+License: Apache-2.0
+Priority: optional
+
+
+Package: hds-ocr-modele-san
+Version: 4.1.0+git87416418-r2
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: 15ab5d235803fe31f85dcc93822f4960
+Size: 5543992
+Filename: hds-ocr-modele-san_4.1.0+git87416418-r2_all.ipk
+Source: hds-ocr-modele.bb
+Description: Modelul tessdata_fast san pentru hds-ocr
+OE: hds-ocr-modele
+HomePage: https://hdsatelit.com
+License: Apache-2.0
+Priority: optional
+
+
+Package: hds-ocr-modele-sin
+Version: 4.1.0+git87416418-r2
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: 211843932262053644abaee341428362
+Size: 1152010
+Filename: hds-ocr-modele-sin_4.1.0+git87416418-r2_all.ipk
+Source: hds-ocr-modele.bb
+Description: Modelul tessdata_fast sin pentru hds-ocr
+OE: hds-ocr-modele
+HomePage: https://hdsatelit.com
+License: Apache-2.0
+Priority: optional
+
+
+Package: hds-ocr-modele-slk
+Version: 4.1.0+git87416418-r2
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: 290bf490ad48fb200954e7f9cd2326da
+Size: 1924382
+Filename: hds-ocr-modele-slk_4.1.0+git87416418-r2_all.ipk
+Source: hds-ocr-modele.bb
+Description: Modelul tessdata_fast slk pentru hds-ocr
+OE: hds-ocr-modele
+HomePage: https://hdsatelit.com
+License: Apache-2.0
+Priority: optional
+
+
+Package: hds-ocr-modele-slv
+Version: 4.1.0+git87416418-r2
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: b1718ce9dd14ca518f02f2b5ec4ddf0a
+Size: 1279826
+Filename: hds-ocr-modele-slv_4.1.0+git87416418-r2_all.ipk
+Source: hds-ocr-modele.bb
+Description: Modelul tessdata_fast slv pentru hds-ocr
+OE: hds-ocr-modele
+HomePage: https://hdsatelit.com
+License: Apache-2.0
+Priority: optional
+
+
+Package: hds-ocr-modele-snd
+Version: 4.1.0+git87416418-r2
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: d409ce455d787a4aa8deb5420e14b484
+Size: 1414710
+Filename: hds-ocr-modele-snd_4.1.0+git87416418-r2_all.ipk
+Source: hds-ocr-modele.bb
+Description: Modelul tessdata_fast snd pentru hds-ocr
+OE: hds-ocr-modele
+HomePage: https://hdsatelit.com
+License: Apache-2.0
+Priority: optional
+
+
+Package: hds-ocr-modele-spa-old
+Version: 4.1.0+git87416418-r2
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: 0a738f929e981e71928d6accc520fd01
+Size: 1666460
+Filename: hds-ocr-modele-spa-old_4.1.0+git87416418-r2_all.ipk
+Source: hds-ocr-modele.bb
+Description: Modelul tessdata_fast spa_old pentru hds-ocr
+OE: hds-ocr-modele
+HomePage: https://hdsatelit.com
+License: Apache-2.0
+Priority: optional
+
+
+Package: hds-ocr-modele-spa
+Version: 4.1.0+git87416418-r2
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: 10996b95e3e917ecc75da39f86260ee4
+Size: 1142956
+Filename: hds-ocr-modele-spa_4.1.0+git87416418-r2_all.ipk
+Source: hds-ocr-modele.bb
+Description: Modelul tessdata_fast spa pentru hds-ocr
+OE: hds-ocr-modele
+HomePage: https://hdsatelit.com
+License: Apache-2.0
+Priority: optional
+
+
+Package: hds-ocr-modele-sqi
+Version: 4.1.0+git87416418-r2
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: 0c3587e0b26d1391907ff95b082d6723
+Size: 877888
+Filename: hds-ocr-modele-sqi_4.1.0+git87416418-r2_all.ipk
+Source: hds-ocr-modele.bb
+Description: Modelul tessdata_fast sqi pentru hds-ocr
+OE: hds-ocr-modele
+HomePage: https://hdsatelit.com
+License: Apache-2.0
+Priority: optional
+
+
+Package: hds-ocr-modele-srp-latn
+Version: 4.1.0+git87416418-r2
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: 789837bd3fc9f3e77121509fc364d9af
+Size: 1794964
+Filename: hds-ocr-modele-srp-latn_4.1.0+git87416418-r2_all.ipk
+Source: hds-ocr-modele.bb
+Description: Modelul tessdata_fast srp_latn pentru hds-ocr
+OE: hds-ocr-modele
+HomePage: https://hdsatelit.com
+License: Apache-2.0
+Priority: optional
+
+
+Package: hds-ocr-modele-srp
+Version: 4.1.0+git87416418-r2
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: b230af24dacbccfcc73cff5f9950ce54
+Size: 961502
+Filename: hds-ocr-modele-srp_4.1.0+git87416418-r2_all.ipk
+Source: hds-ocr-modele.bb
+Description: Modelul tessdata_fast srp pentru hds-ocr
+OE: hds-ocr-modele
+HomePage: https://hdsatelit.com
+License: Apache-2.0
+Priority: optional
+
+
+Package: hds-ocr-modele-sun
+Version: 4.1.0+git87416418-r2
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: 887b4c97ea2bd265d53c8f88ce7c9297
+Size: 771184
+Filename: hds-ocr-modele-sun_4.1.0+git87416418-r2_all.ipk
+Source: hds-ocr-modele.bb
+Description: Modelul tessdata_fast sun pentru hds-ocr
+OE: hds-ocr-modele
+HomePage: https://hdsatelit.com
+License: Apache-2.0
+Priority: optional
+
+
+Package: hds-ocr-modele-swa
+Version: 4.1.0+git87416418-r2
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: 92b9cb574159e46de33a06e2b584a29d
+Size: 1094816
+Filename: hds-ocr-modele-swa_4.1.0+git87416418-r2_all.ipk
+Source: hds-ocr-modele.bb
+Description: Modelul tessdata_fast swa pentru hds-ocr
+OE: hds-ocr-modele
+HomePage: https://hdsatelit.com
+License: Apache-2.0
+Priority: optional
+
+
+Package: hds-ocr-modele-swe
+Version: 4.1.0+git87416418-r2
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: d3c86f5b5e0ee8d74ddc0c2528438b2b
+Size: 2510640
+Filename: hds-ocr-modele-swe_4.1.0+git87416418-r2_all.ipk
+Source: hds-ocr-modele.bb
+Description: Modelul tessdata_fast swe pentru hds-ocr
+OE: hds-ocr-modele
+HomePage: https://hdsatelit.com
+License: Apache-2.0
+Priority: optional
+
+
+Package: hds-ocr-modele-syr
+Version: 4.1.0+git87416418-r2
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: af7e2c292bc9cc0c07222e59d6b37d2e
+Size: 1622386
+Filename: hds-ocr-modele-syr_4.1.0+git87416418-r2_all.ipk
+Source: hds-ocr-modele.bb
+Description: Modelul tessdata_fast syr pentru hds-ocr
+OE: hds-ocr-modele
+HomePage: https://hdsatelit.com
+License: Apache-2.0
+Priority: optional
+
+
+Package: hds-ocr-modele-tam
+Version: 4.1.0+git87416418-r2
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: 6d0f54cc3b9b14d5941b3691f914b868
+Size: 1370482
+Filename: hds-ocr-modele-tam_4.1.0+git87416418-r2_all.ipk
+Source: hds-ocr-modele.bb
+Description: Modelul tessdata_fast tam pentru hds-ocr
+OE: hds-ocr-modele
+HomePage: https://hdsatelit.com
+License: Apache-2.0
+Priority: optional
+
+
+Package: hds-ocr-modele-tat
+Version: 4.1.0+git87416418-r2
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: 841c6a546dfb710ca3a96d1545d28d18
+Size: 907816
+Filename: hds-ocr-modele-tat_4.1.0+git87416418-r2_all.ipk
+Source: hds-ocr-modele.bb
+Description: Modelul tessdata_fast tat pentru hds-ocr
+OE: hds-ocr-modele
+HomePage: https://hdsatelit.com
+License: Apache-2.0
+Priority: optional
+
+
+Package: hds-ocr-modele-tel
+Version: 4.1.0+git87416418-r2
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: 2595ebaaa50688f384a045b0ffd1edd1
+Size: 1261360
+Filename: hds-ocr-modele-tel_4.1.0+git87416418-r2_all.ipk
+Source: hds-ocr-modele.bb
+Description: Modelul tessdata_fast tel pentru hds-ocr
+OE: hds-ocr-modele
+HomePage: https://hdsatelit.com
+License: Apache-2.0
+Priority: optional
+
+
+Package: hds-ocr-modele-tgk
+Version: 4.1.0+git87416418-r2
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: 54ff7e21bd5a5430be84dad9aa5b28dc
+Size: 1181678
+Filename: hds-ocr-modele-tgk_4.1.0+git87416418-r2_all.ipk
+Source: hds-ocr-modele.bb
+Description: Modelul tessdata_fast tgk pentru hds-ocr
+OE: hds-ocr-modele
+HomePage: https://hdsatelit.com
+License: Apache-2.0
+Priority: optional
+
+
+Package: hds-ocr-modele-tha
+Version: 4.1.0+git87416418-r2
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: 688a2f8b8a4b5b6309af2eb68ad267fb
+Size: 904432
+Filename: hds-ocr-modele-tha_4.1.0+git87416418-r2_all.ipk
+Source: hds-ocr-modele.bb
+Description: Modelul tessdata_fast tha pentru hds-ocr
+OE: hds-ocr-modele
+HomePage: https://hdsatelit.com
+License: Apache-2.0
+Priority: optional
+
+
+Package: hds-ocr-modele-tir
+Version: 4.1.0+git87416418-r2
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: 948f0ed08ba8e9c2185ebe1a5e6b8aa7
+Size: 303816
+Filename: hds-ocr-modele-tir_4.1.0+git87416418-r2_all.ipk
+Source: hds-ocr-modele.bb
+Description: Modelul tessdata_fast tir pentru hds-ocr
+OE: hds-ocr-modele
+HomePage: https://hdsatelit.com
+License: Apache-2.0
+Priority: optional
+
+
+Package: hds-ocr-modele-ton
+Version: 4.1.0+git87416418-r2
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: 74576e999efab3082763a079493d5472
+Size: 592922
+Filename: hds-ocr-modele-ton_4.1.0+git87416418-r2_all.ipk
+Source: hds-ocr-modele.bb
+Description: Modelul tessdata_fast ton pentru hds-ocr
+OE: hds-ocr-modele
+HomePage: https://hdsatelit.com
+License: Apache-2.0
+Priority: optional
+
+
+Package: hds-ocr-modele-tur
+Version: 4.1.0+git87416418-r2
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: 846f6f1ec8ed3d6d8bb5d2f9bdadc557
+Size: 2032172
+Filename: hds-ocr-modele-tur_4.1.0+git87416418-r2_all.ipk
+Source: hds-ocr-modele.bb
+Description: Modelul tessdata_fast tur pentru hds-ocr
+OE: hds-ocr-modele
+HomePage: https://hdsatelit.com
+License: Apache-2.0
+Priority: optional
+
+
+Package: hds-ocr-modele-uig
+Version: 4.1.0+git87416418-r2
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: 340cb432d195a02b577b35e6c29d355a
+Size: 1868404
+Filename: hds-ocr-modele-uig_4.1.0+git87416418-r2_all.ipk
+Source: hds-ocr-modele.bb
+Description: Modelul tessdata_fast uig pentru hds-ocr
+OE: hds-ocr-modele
+HomePage: https://hdsatelit.com
+License: Apache-2.0
+Priority: optional
+
+
+Package: hds-ocr-modele-ukr
+Version: 4.1.0+git87416418-r2
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: 41ac6d95f6a0f54b4f77fe57e1accece
+Size: 1671854
+Filename: hds-ocr-modele-ukr_4.1.0+git87416418-r2_all.ipk
+Source: hds-ocr-modele.bb
+Description: Modelul tessdata_fast ukr pentru hds-ocr
+OE: hds-ocr-modele
+HomePage: https://hdsatelit.com
+License: Apache-2.0
+Priority: optional
+
+
+Package: hds-ocr-modele-urd
+Version: 4.1.0+git87416418-r2
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: d8f65a60e65566d7953929551b3b86be
+Size: 1038620
+Filename: hds-ocr-modele-urd_4.1.0+git87416418-r2_all.ipk
+Source: hds-ocr-modele.bb
+Description: Modelul tessdata_fast urd pentru hds-ocr
+OE: hds-ocr-modele
+HomePage: https://hdsatelit.com
+License: Apache-2.0
+Priority: optional
+
+
+Package: hds-ocr-modele-uzb-cyrl
+Version: 4.1.0+git87416418-r2
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: f14e497e81f586f70e221a6a01e1cf76
+Size: 844812
+Filename: hds-ocr-modele-uzb-cyrl_4.1.0+git87416418-r2_all.ipk
+Source: hds-ocr-modele.bb
+Description: Modelul tessdata_fast uzb_cyrl pentru hds-ocr
+OE: hds-ocr-modele
+HomePage: https://hdsatelit.com
+License: Apache-2.0
+Priority: optional
+
+
+Package: hds-ocr-modele-uzb
+Version: 4.1.0+git87416418-r2
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: 0552a687556aa121dfbfaca8ffdb931a
+Size: 3129826
+Filename: hds-ocr-modele-uzb_4.1.0+git87416418-r2_all.ipk
+Source: hds-ocr-modele.bb
+Description: Modelul tessdata_fast uzb pentru hds-ocr
+OE: hds-ocr-modele
+HomePage: https://hdsatelit.com
+License: Apache-2.0
+Priority: optional
+
+
+Package: hds-ocr-modele-vie
+Version: 4.1.0+git87416418-r2
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: 59c74cd7fa54606b29f6a8e7c38f19e4
+Size: 425666
+Filename: hds-ocr-modele-vie_4.1.0+git87416418-r2_all.ipk
+Source: hds-ocr-modele.bb
+Description: Modelul tessdata_fast vie pentru hds-ocr
+OE: hds-ocr-modele
+HomePage: https://hdsatelit.com
+License: Apache-2.0
+Priority: optional
+
+
+Package: hds-ocr-modele-yid
+Version: 4.1.0+git87416418-r2
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: f34b82146548d61256550e016ab17d45
+Size: 364718
+Filename: hds-ocr-modele-yid_4.1.0+git87416418-r2_all.ipk
+Source: hds-ocr-modele.bb
+Description: Modelul tessdata_fast yid pentru hds-ocr
+OE: hds-ocr-modele
+HomePage: https://hdsatelit.com
+License: Apache-2.0
+Priority: optional
+
+
+Package: hds-ocr-modele-yor
+Version: 4.1.0+git87416418-r2
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: 825554e67332170f7813e7df5c6263e5
+Size: 598100
+Filename: hds-ocr-modele-yor_4.1.0+git87416418-r2_all.ipk
+Source: hds-ocr-modele.bb
+Description: Modelul tessdata_fast yor pentru hds-ocr
+OE: hds-ocr-modele
+HomePage: https://hdsatelit.com
+License: Apache-2.0
+Priority: optional
+
+
+Package: hds-ocr-modele
+Version: 4.1.0+git87416418-r2
+Depends: hds-ocr-modele-ces, hds-ocr-modele-deu, hds-ocr-modele-fra, hds-ocr-modele-hun, hds-ocr-modele-ita, hds-ocr-modele-lista, hds-ocr-modele-pol, hds-ocr-modele-ron, hds-ocr-modele-spa
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: b5909b36f5e704f513cf31dbc1ff5e45
+Size: 858
+Filename: hds-ocr-modele_4.1.0+git87416418-r2_all.ipk
+Source: hds-ocr-modele.bb
+Description: HDSatelit: modelele tessdata_fast pentru hds-ocr
+OE: hds-ocr-modele
+HomePage: https://hdsatelit.com
+License: Apache-2.0
+Priority: optional
+
+
+Package: hds-software-video
+Version: 1.0-r1
+Depends: busybox, ffmpeg
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: d69ed6b58da1c896b66fc9ba6e7ef5ce
+Size: 1262
+Filename: hds-software-video_1.0-r1_all.ipk
+Source: hds-software-video_1.0.bb
+Description: Limita de memorie pentru decodarea video prin procesor
+OE: hds-software-video
+HomePage: https://hdsatelit.com
+License: GPL-2.0-only
+Priority: optional
+
+
+Package: hdsatelit-ajutor
+Version: 2026.11.29.2-r0
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: 70e8c82aaffd22fbae71d98eedf26c86
+Size: 1342528
+Filename: hdsatelit-ajutor_2026.11.29.2-r0_all.ipk
+Source: hdsatelit-ajutor.bb
+Description: HDSatelit: ajutorul receptorului fara internet (textele paginilor de ajutor, fara poze)
+OE: hdsatelit-ajutor
+HomePage: https://hdsatelit.com
+License: GPL-2.0-only
+Priority: optional
+
+
+Package: hdsatelit-cauta-dictionar
+Version: 2026.12.05.2-r0
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: ed2fae86866a0c1debcd0aef1796ae1f
+Size: 389108
+Filename: hdsatelit-cauta-dictionar_2026.12.05.2-r0_all.ipk
+Source: hdsatelit-cauta-dictionar.bb
+Description: HDSatelit: dictionarul cautarii din meniu (cum cauta oamenii setarile, in limbile meniului)
+OE: hdsatelit-cauta-dictionar
+HomePage: https://hdsatelit.com
+License: GPL-2.0-only
+Priority: optional
+
+
+Package: hdsatelit-fonturi-emoji
+Version: 3.002-r0
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: 7e60eac43a2fff7c26ff557d3dc28892
+Size: 111230
+Filename: hdsatelit-fonturi-emoji_3.002-r0_all.ipk
+Source: hdsatelit-fonturi-emoji.bb
+Description: Font monocrom pentru emoji
+OE: hdsatelit-fonturi-emoji
+HomePage: https://github.com/googlefonts/noto-emoji
+License: OFL-1.1
+Priority: optional
+
+
+Package: hdsatelit-fonturi-tiresias
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: 3e071588f9d6742f034400b70c782619
+Size: 72354
+Filename: hdsatelit-fonturi-tiresias_1.0-r0_all.ipk
+Source: hdsatelit-fonturi-tiresias.bb
+Description: Fonturile Tiresias Infofont si Tiresias PCfont
+OE: hdsatelit-fonturi-tiresias
+HomePage: https://hdsatelit.com
+License: GPL-3.0-or-later
+Priority: optional
+
+
+Package: hdsatelit-ipv6
+Version: 0.1.0-r0
+Recommends: update-rc.d
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: 2a270e2a741bf7bc81ebd3bcd5a04178
+Size: 2168
+Filename: hdsatelit-ipv6_0.1.0-r0_all.ipk
+Source: hdsatelit-ipv6.bb
+Description: HDSatelit: IPv6 oprit din fabrica, pornit numai cu semnul /etc/hds-ipv6-pornit
+OE: hdsatelit-ipv6
+HomePage: https://hdsatelit.com
+License: GPL-2.0-only
+Priority: optional
+
+
+Package: hdsatelit-jurnal
+Version: 0.1.0-r8
+Depends: enigma2-plugin-systemplugins-hdsrutevechi, kmod
+Recommends: update-rc.d
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: 9ff3bbf8f391feb026bdaa6712eb28ba
+Size: 6336
+Filename: hdsatelit-jurnal_0.1.0-r8_all.ipk
+Source: hdsatelit-jurnal.bb
+Description: HDSatelit: jurnalul sistemului pastrat dupa o oprire necurata, placa Wi-Fi mai tacuta in jurnal
+OE: hdsatelit-jurnal
+HomePage: https://hdsatelit.com
+License: GPL-2.0-only
+Priority: optional
+
+
+Package: hdsatelit-netguard
+Version: 0.1.3-r0
+Depends: iproute2-ip
+Recommends: update-rc.d
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: 1b0ddbef2f37871b98067d8c6bef9b08
+Size: 3134
+Filename: hdsatelit-netguard_0.1.3-r0_all.ipk
+Source: hdsatelit-netguard.bb
+Description: HDSatelit: ruta blackhole spre serverul de autorizare Dinobot (showiframe)
+OE: hdsatelit-netguard
+HomePage: https://hdsatelit.com
+License: CLOSED
+Priority: optional
+
+
+Package: hdsatelit-noduri
+Version: 0.1.1-r0
+Recommends: update-rc.d
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: 75981f8d4006b68bb534a5ed116dc2e4
+Size: 3228
+Filename: hdsatelit-noduri_0.1.1-r0_all.ipk
+Source: hdsatelit-noduri.bb
+Description: HDSatelit: drepturile nodurilor de baza din /dev, puse la loc dupa mdev -s
+OE: hdsatelit-noduri
+HomePage: https://hdsatelit.com
+License: CLOSED
+Priority: optional
+
+
+Package: hdsatelit-opensubtitles
+Version: 1.0-r0
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: 4df1f443c89319b6f0cbfa9db2e03bca
+Size: 874
+Filename: hdsatelit-opensubtitles_1.0-r0_all.ipk
+Source: hdsatelit-opensubtitles.bb
+Description: HD Satelit: cheia aplicatiei OpenSubtitles.com pentru cautarea subtitrarilor pe internet
+OE: hdsatelit-opensubtitles
+HomePage: https://hdsatelit.com
+License: CLOSED
+Priority: optional
+
+
+Package: hdsatelit-skin
+Version: 0.8.0-r3.hds1.prm2pal1.tdn3badge1.tdn3bara1.tdn3bprev1.tdn8pro1.thm0112a1.thm0212a1.uni6yt1
+Depends: enigma2-hdsatelit, python3-json
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: d25124f3c4f2e36ba7b71f7de43efdb9
+Size: 2968280
+Filename: hdsatelit-skin_0.8.0-r3.hds1.prm2pal1.tdn3badge1.tdn3bara1.tdn3bprev1.tdn8pro1.thm0112a1.thm0212a1.uni6yt1_all.ipk
+Source: hdsatelit-skin.bb
+Description: Skinul HDSatelit
+OE: hdsatelit-skin
+HomePage: https://hdsatelit.com
+License: CLOSED
+Priority: optional
+
+
+Package: hdsatelit-ssh
+Version: 0.1.0-r5
+Depends: busybox, openssl-bin, shadow, util-linux-flock
+Recommends: update-rc.d
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: 9fc12c579862738c096e46e021643a52
+Size: 10980
+Filename: hdsatelit-ssh_0.1.0-r5_all.ipk
+Source: hdsatelit-ssh.bb
+Description: HDSatelit: parola receptorului (root) si regulile parolei din reteaua de acasa pentru SSH, Telnet si FTP
+OE: hdsatelit-ssh
+HomePage: https://hdsatelit.com
+License: GPL-2.0-only
+Priority: optional
+
+
+Package: hdsatelit-watchdog
+Version: 0.1.0-r31.teh1.tdn1
+Depends: iproute2-ip, python3-core, python3-fcntl, python3-misc, python3-netclient, shadow
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: c826cdb2c9941ae2e0519564c9cc9b29
+Size: 66310
+Filename: hdsatelit-watchdog_0.1.0-r31.teh1.tdn1_all.ipk
+Source: hdsatelit-watchdog.bb
+Description: Paznic HDSatelit pentru pornirea nativa (watchdog hardware, independent de enigma2)
+OE: hdsatelit-watchdog
+HomePage: https://hdsatelit.com
+License: CLOSED
+Priority: optional
+
+
+Package: hdsatelit-wifi-usb
+Version: 1.0-r0
+Depends: usb-modeswitch, usb-modeswitch-data, util-linux-eject
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: 625baf232642c9a9a813d29b9474358b
+Size: 1006
+Filename: hdsatelit-wifi-usb_1.0-r0_all.ipk
+Source: hdsatelit-wifi-usb.bb
+Description: Comutare automata pentru adaptoare Wi-Fi USB cu disc de instalare
+OE: hdsatelit-wifi-usb
+HomePage: https://hdsatelit.com
+License: MIT
+Priority: optional
+
+
+Package: iso-codes-locale
+Version: 4.20.1-r0
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: fd9dabea7ce86a368fc20493c99b7037
+Size: 6073640
+Filename: iso-codes-locale_4.20.1-r0_all.ipk
+Source: iso-codes_4.20.1.bb
+Description: ISO language, territory, currency, script codes and their translations
+OE: iso-codes
+HomePage: https://salsa.debian.org/iso-codes-team/iso-codes
+License: LGPL-2.1-or-later
+Priority: optional
+
+
+Package: iso-codes
+Version: 4.20.1-r0
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: a24134ab65034d99f7699d4fd57cba62
+Size: 368466
+Filename: iso-codes_4.20.1-r0_all.ipk
+Source: iso-codes_4.20.1.bb
+Description: ISO language, territory, currency, script codes and their translations
+OE: iso-codes
+HomePage: https://salsa.debian.org/iso-codes-team/iso-codes
+License: LGPL-2.1-or-later
+Priority: optional
+
+
+Package: linux-firmware-rtl-nic
+Version: 1:20261019-r0.1
+Depends: linux-firmware-whence-license
+Section: kernel
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: cdba7e6232d0732858f4e6a80c71b689
+Size: 46578
+Filename: linux-firmware-rtl-nic_20261019-r0.1_all.ipk
+Source: linux-firmware_20261019.bb
+Description: Firmware files for use with Linux kernel
+OE: linux-firmware
+HomePage: https://www.kernel.org/
+License: LicenseRef-Firmware-WHENCE
+Priority: optional
+
+
+Package: linux-firmware-whence-license
+Version: 1:20261019-r0.1
+Section: kernel
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: d0571b048361389461295c1011c9c591
+Size: 57908
+Filename: linux-firmware-whence-license_20261019-r0.1_all.ipk
+Source: linux-firmware_20261019.bb
+Description: Firmware files for use with Linux kernel
+OE: linux-firmware
+HomePage: https://www.kernel.org/
+License: LicenseRef-Firmware-WHENCE
+Priority: optional
+
+
+Package: netbase
+Version: 1:6.6-r0.3
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: 8dc5dcae4d8f3fc75bed51d40b397ffe
+Size: 10120
+Filename: netbase_6.6-r0.3_all.ipk
+Source: netbase_6.6.bb
+Description: Basic TCP/IP networking support
+OE: netbase
+HomePage: http://packages.debian.org/netbase
+License: GPL-2.0-only
+Priority: optional
+
+
+Package: openresolv
+Version: 3.17.4-r5.hds1
+Provides: resolvconf
+Conflicts: resolvconf
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: e6058421c4ee5dee48f3e89dfd161cee
+Size: 19862
+Filename: openresolv_3.17.4-r5.hds1_all.ipk
+Source: openresolv_git.bb
+Description: management framework for resolv.conf
+OE: openresolv
+HomePage: https://github.com/NetworkConfiguration/openresolv
+License: BSD-2-Clause
+Priority: optional
+
+
+Package: run-postinsts
+Version: 1.0-r0
+Depends: util-linux-flock
+Recommends: update-rc.d
+Section: devel
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: afd4442941277359bb788631ba955b7a
+Size: 1986
+Filename: run-postinsts_1.0-r0_all.ipk
+Source: run-postinsts_1.0.bb
+Description: Runs postinstall scripts on first boot of the target device
+OE: run-postinsts
+HomePage: https://hdsatelit.com
+License: MIT
+Priority: optional
+
+
+Package: ttf-dejavu-common
+Version: 2.37-r0
+Section: fonts
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: 258db2642cebb503c3eb178fa7023d0b
+Size: 826
+Filename: ttf-dejavu-common_2.37-r0_all.ipk
+Source: ttf-dejavu_2.37.bb
+Description: DejaVu font - TTF Edition
+OE: ttf-dejavu
+HomePage: http://dejavu.sourceforge.net/wiki/
+License: Bitstream-Vera
+Priority: optional
+
+
+Package: ttf-dejavu-mathtexgyre
+Version: 2.37-r0
+Depends: fontconfig-utils, ttf-dejavu-common
+Section: fonts
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: 53a718a2f48bd70458addbb9f9dab18b
+Size: 265488
+Filename: ttf-dejavu-mathtexgyre_2.37-r0_all.ipk
+Source: ttf-dejavu_2.37.bb
+Description: DejaVu font - TTF Edition
+OE: ttf-dejavu
+HomePage: http://dejavu.sourceforge.net/wiki/
+License: Bitstream-Vera
+Priority: optional
+
+
+Package: ttf-dejavu-sans-condensed
+Version: 2.37-r0
+Depends: fontconfig-utils, ttf-dejavu-common
+Section: fonts
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: a7c08ccb59dbaaa85c6b6219cd9dc3df
+Size: 905072
+Filename: ttf-dejavu-sans-condensed_2.37-r0_all.ipk
+Source: ttf-dejavu_2.37.bb
+Description: DejaVu font - TTF Edition
+OE: ttf-dejavu
+HomePage: http://dejavu.sourceforge.net/wiki/
+License: Bitstream-Vera
+Priority: optional
+
+
+Package: ttf-dejavu-sans-mono
+Version: 2.37-r0
+Depends: fontconfig-utils, ttf-dejavu-common
+Section: fonts
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: b7c7ac9d706f78c54d5dc0b3564ebe58
+Size: 504398
+Filename: ttf-dejavu-sans-mono_2.37-r0_all.ipk
+Source: ttf-dejavu_2.37.bb
+Description: DejaVu font - TTF Edition
+OE: ttf-dejavu
+HomePage: http://dejavu.sourceforge.net/wiki/
+License: Bitstream-Vera
+Priority: optional
+
+
+Package: ttf-dejavu-sans
+Version: 2.37-r0
+Depends: fontconfig-utils, ttf-dejavu-common
+Section: fonts
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: aa64a7be34261a68c83ecc789d9997ed
+Size: 1153924
+Filename: ttf-dejavu-sans_2.37-r0_all.ipk
+Source: ttf-dejavu_2.37.bb
+Description: DejaVu font - TTF Edition
+OE: ttf-dejavu
+HomePage: http://dejavu.sourceforge.net/wiki/
+License: Bitstream-Vera
+Priority: optional
+
+
+Package: ttf-dejavu-serif-condensed
+Version: 2.37-r0
+Depends: fontconfig-utils, ttf-dejavu-common
+Section: fonts
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: 70ba3f2374790570b2b683ff62368e8b
+Size: 576306
+Filename: ttf-dejavu-serif-condensed_2.37-r0_all.ipk
+Source: ttf-dejavu_2.37.bb
+Description: DejaVu font - TTF Edition
+OE: ttf-dejavu
+HomePage: http://dejavu.sourceforge.net/wiki/
+License: Bitstream-Vera
+Priority: optional
+
+
+Package: ttf-dejavu-serif
+Version: 2.37-r0
+Depends: fontconfig-utils, ttf-dejavu-common
+Section: fonts
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: 90d8641495ab8b7ebec9e5e0b0bd243e
+Size: 606068
+Filename: ttf-dejavu-serif_2.37-r0_all.ipk
+Source: ttf-dejavu_2.37.bb
+Description: DejaVu font - TTF Edition
+OE: ttf-dejavu
+HomePage: http://dejavu.sourceforge.net/wiki/
+License: Bitstream-Vera
+Priority: optional
+
+
+Package: tuxbox-common
+Version: 1.0+git1030+194f4de0+194f4de3c3-r0.hds10+sb202611290540
+Section: base
+Architecture: all
+Maintainer: OE-Alliance team
+MD5Sum: 5e4772aa2b61d3ca00831f878f5c5f44
+Size: 78246
+Filename: tuxbox-common_1.0+git1030+194f4de0+194f4de3c3-r0.hds10+sb202611290540_all.ipk
+Source: tuxbox-common_0.1.1.bb
+Description: Tuxbox common files
+OE: tuxbox-common
+HomePage: https://hdsatelit.com
+License: GPL-2.0-only
+Priority: optional
+
+
+Package: tzdata-africa
+Version: 2026e-r1
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: 559d0da6d51cfa400495869c6d6169c1
+Size: 3942
+Filename: tzdata-africa_2026e-r1_all.ipk
+Source: tzdata.bb
+Description: Timezone data
+OE: tzdata
+HomePage: http://www.iana.org/time-zones
+License: BSD-3-Clause AND LicenseRef-PD
+Priority: optional
+
+
+Package: tzdata-americas
+Version: 2026e-r1
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: 985cb123b581f71e5ab26d598dd82c7a
+Size: 22060
+Filename: tzdata-americas_2026e-r1_all.ipk
+Source: tzdata.bb
+Description: Timezone data
+OE: tzdata
+HomePage: http://www.iana.org/time-zones
+License: BSD-3-Clause AND LicenseRef-PD
+Priority: optional
+
+
+Package: tzdata-antarctica
+Version: 2026e-r1
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: a84437049153c026c599467dd0b35ae5
+Size: 2824
+Filename: tzdata-antarctica_2026e-r1_all.ipk
+Source: tzdata.bb
+Description: Timezone data
+OE: tzdata
+HomePage: http://www.iana.org/time-zones
+License: BSD-3-Clause AND LicenseRef-PD
+Priority: optional
+
+
+Package: tzdata-arctic
+Version: 2026e-r1
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: 597fd03e56f239bf8bad8e4273838ed9
+Size: 1136
+Filename: tzdata-arctic_2026e-r1_all.ipk
+Source: tzdata.bb
+Description: Timezone data
+OE: tzdata
+HomePage: http://www.iana.org/time-zones
+License: BSD-3-Clause AND LicenseRef-PD
+Priority: optional
+
+
+Package: tzdata-asia
+Version: 2026e-r1
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: 8665f8e4df2ca10db5ab36f89d016a8d
+Size: 14036
+Filename: tzdata-asia_2026e-r1_all.ipk
+Source: tzdata.bb
+Description: Timezone data
+OE: tzdata
+HomePage: http://www.iana.org/time-zones
+License: BSD-3-Clause AND LicenseRef-PD
+Priority: optional
+
+
+Package: tzdata-atlantic
+Version: 2026e-r1
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: 80c7c674a265580599361c04d6970bc9
+Size: 3546
+Filename: tzdata-atlantic_2026e-r1_all.ipk
+Source: tzdata.bb
+Description: Timezone data
+OE: tzdata
+HomePage: http://www.iana.org/time-zones
+License: BSD-3-Clause AND LicenseRef-PD
+Priority: optional
+
+
+Package: tzdata-australia
+Version: 2026e-r1
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: db26510df6a2d8c5859b194180dfbe39
+Size: 2694
+Filename: tzdata-australia_2026e-r1_all.ipk
+Source: tzdata.bb
+Description: Timezone data
+OE: tzdata
+HomePage: http://www.iana.org/time-zones
+License: BSD-3-Clause AND LicenseRef-PD
+Priority: optional
+
+
+Package: tzdata-core
+Version: 2026e-r1
+Depends: tzdata-europe
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: e3bb8ac34ff63b294b9e7c91734d0a54
+Size: 57626
+Filename: tzdata-core_2026e-r1_all.ipk
+Source: tzdata.bb
+Description: Timezone data
+OE: tzdata
+HomePage: http://www.iana.org/time-zones
+License: BSD-3-Clause AND LicenseRef-PD
+Priority: optional
+
+
+Package: tzdata-europe
+Version: 2026e-r1
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: e24906d38c4dbfa40615d28a615aad8f
+Size: 8548
+Filename: tzdata-europe_2026e-r1_all.ipk
+Source: tzdata.bb
+Description: Timezone data
+OE: tzdata
+HomePage: http://www.iana.org/time-zones
+License: BSD-3-Clause AND LicenseRef-PD
+Priority: optional
+
+
+Package: tzdata-misc
+Version: 2026e-r1
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: 62a530d006ee76b34ad39daabcfafcad
+Size: 6884
+Filename: tzdata-misc_2026e-r1_all.ipk
+Source: tzdata.bb
+Description: Timezone data
+OE: tzdata
+HomePage: http://www.iana.org/time-zones
+License: BSD-3-Clause AND LicenseRef-PD
+Priority: optional
+
+
+Package: tzdata-pacific
+Version: 2026e-r1
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: 7b887383a1c4e7e1075fbcd53bcf6411
+Size: 4668
+Filename: tzdata-pacific_2026e-r1_all.ipk
+Source: tzdata.bb
+Description: Timezone data
+OE: tzdata
+HomePage: http://www.iana.org/time-zones
+License: BSD-3-Clause AND LicenseRef-PD
+Priority: optional
+
+
+Package: tzdata-posix
+Version: 2026e-r1
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: cfbc4e48684b4871aa39de7945d79254
+Size: 56954
+Filename: tzdata-posix_2026e-r1_all.ipk
+Source: tzdata.bb
+Description: Timezone data
+OE: tzdata
+HomePage: http://www.iana.org/time-zones
+License: BSD-3-Clause AND LicenseRef-PD
+Priority: optional
+
+
+Package: tzdata-right
+Version: 2026e-r1
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: 90095f2934680f9b9117ebf48ba2c81e
+Size: 58430
+Filename: tzdata-right_2026e-r1_all.ipk
+Source: tzdata.bb
+Description: Timezone data
+OE: tzdata
+HomePage: http://www.iana.org/time-zones
+License: BSD-3-Clause AND LicenseRef-PD
+Priority: optional
+
+
+Package: tzdata
+Version: 2026e-r1
+Depends: tzdata-africa, tzdata-americas, tzdata-antarctica, tzdata-arctic, tzdata-asia, tzdata-atlantic, tzdata-australia, tzdata-core, tzdata-europe, tzdata-misc, tzdata-pacific
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: a5e150543b4ac671ca6c60e1c60aafc3
+Size: 958
+Filename: tzdata_2026e-r1_all.ipk
+Source: tzdata.bb
+Description: Timezone data
+OE: tzdata
+HomePage: http://www.iana.org/time-zones
+License: BSD-3-Clause AND LicenseRef-PD
+Priority: optional
+
+
+Package: update-rc.d
+Version: 0.8+git0+b8f9501050-r0
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: b9195ed9a5b63f7e599f153d7dc752e9
+Size: 3156
+Filename: update-rc.d_0.8+git0+b8f9501050-r0_all.ipk
+Source: update-rc.d_0.8.bb
+Description: manage symlinks in /etc/rcN.d
+OE: update-rc.d
+HomePage: http://github.com/philb/update-rc.d/
+License: GPL-2.0-or-later
+Priority: optional
+
+
+Package: usb-modeswitch-data
+Version: 20251207-r0
+Depends: usb-modeswitch (>= 2.4.0)
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: 41d94953ff0aa884add40f29f44cc582
+Size: 21144
+Filename: usb-modeswitch-data_20251207-r0_all.ipk
+Source: usb-modeswitch-data_20251207.bb
+Description: Data files for usbmodeswitch
+OE: usb-modeswitch-data
+HomePage: https://hdsatelit.com
+License: GPL-2.0-only
+Priority: optional
+
+
+Package: volatile-media
+Version: 2.0-r0.hds1.hdsrun1
+Section: base
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: e6020f31e0558985f62494d98f3fa6e8
+Size: 1156
+Filename: volatile-media_2.0-r0.hds1.hdsrun1_all.ipk
+Source: volatile-media.bb
+Description: Mounts and populates a tmpfs over /media
+OE: volatile-media
+HomePage: https://hdsatelit.com
+License: GPL-2.0-or-later
+Priority: optional
+
+
+Package: wireless-regdb-static
+Version: 2026.09.03-r0
+Section: net
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: 5e37eca7977c345c822b0067823b5959
+Size: 4464
+Filename: wireless-regdb-static_2026.09.03-r0_all.ipk
+Source: wireless-regdb_2026.09.03.bb
+Description: Wireless Central Regulatory Domain Database
+OE: wireless-regdb
+HomePage: https://wireless.wiki.kernel.org/en/developers/regulatory/crda
+License: ISC
+Priority: optional
+
+
+Package: wireless-regdb
+Version: 2026.09.03-r0
+Conflicts: wireless-regdb-static
+Suggests: crda
+Section: net
+Architecture: all
+Maintainer: Monea Software pentru HD Satelit
+MD5Sum: dd566acf915512a33f0ad1fd32716a8d
+Size: 4688
+Filename: wireless-regdb_2026.09.03-r0_all.ipk
+Source: wireless-regdb_2026.09.03.bb
+Description: Wireless Central Regulatory Domain Database
+OE: wireless-regdb
+HomePage: https://wireless.wiki.kernel.org/en/developers/regulatory/crda
+License: ISC
+Priority: optional
+
+
