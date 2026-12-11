@@ -16696,14 +16696,14 @@ Priority: optional
 
 
 Package: xc-system
-Version: 1.0-r14
+Version: 1.0-r15
 Depends: kernel-module-dm-mod, kernel-module-dm-snapshot, libc6 (>= 2.44+git0+34106fee69), python3-core, python3-ctypes, python3-json
 Section: base
 Architecture: xcyber
 Maintainer: Monea Software pentru HD Satelit
-MD5Sum: 21e49ee8975a0259729fb9955481d53e
-Size: 15238
-Filename: xc-system_1.0-r14_xcyber.ipk
+MD5Sum: aaacf23c397fd4a9ba7baac4285971a5
+Size: 15610
+Filename: xc-system_1.0-r15_xcyber.ipk
 Source: xc-system_1.0.bb
 Description: XCONN X-CYBER system fixes: reboot to the boot drive, Android once, boot options, DHCP address kept, plugin audio on HDMI, SD card start, deep standby wake
 OE: xc-system
