@@ -1,0 +1,2 @@
+hdsatelit-semnatura 1 stare.json
+ed25519 d730d7f65a4b14d8 5rkOhOJrkHbV9r97r9z/lj8uN0GlhC4ypHpQJLjVUKaRsrDk3s2mXLrawhUG9hBggnovViOS785385jKZpOSCw==
