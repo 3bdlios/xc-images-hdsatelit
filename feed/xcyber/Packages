@@ -83,16 +83,16 @@ Priority: optional
 
 
 Package: enigma2-hdsatelit-oaweather-compat
-Version: 0.8.0+git60+05592f019d-r6.xc1
-Depends: enigma2-hdsatelit (= 0.8.0+git60+05592f019d-r6.xc1)
-Replaces: enigma2-hdsatelit (<< 0.8.0+git60+05592f019d-r6.xc1)
+Version: 0.8.0+git6002+f9829f1398-r6.xc1
+Depends: enigma2-hdsatelit (= 0.8.0+git6002+f9829f1398-r6.xc1)
+Replaces: enigma2-hdsatelit (<< 0.8.0+git6002+f9829f1398-r6.xc1)
 Conflicts: enigma2-plugin-extensions-oaweather
 Section: base
 Architecture: xcyber
 Maintainer: Monea Software pentru HD Satelit
-MD5Sum: 357adf3c03d84d3c65a0b32cd67e5b0f
-Size: 1486
-Filename: enigma2-hdsatelit-oaweather-compat_0.8.0+git60+05592f019d-r6.xc1_xcyber.ipk
+MD5Sum: 7603935d839ceda0c4d10442db015576
+Size: 1492
+Filename: enigma2-hdsatelit-oaweather-compat_0.8.0+git6002+f9829f1398-r6.xc1_xcyber.ipk
 Source: enigma2-hdsatelit.bb
 Description: HD Satelit Weather source compatibility
 OE: enigma2-hdsatelit
@@ -102,14 +102,14 @@ Priority: optional
 
 
 Package: enigma2-hdsatelit-po-ar
-Version: 0.8.0+git60+05592f019d-r6.xc1
+Version: 0.8.0+git6002+f9829f1398-r6.xc1
 Depends: enigma2-hdsatelit
 Section: base
 Architecture: xcyber
 Maintainer: Monea Software pentru HD Satelit
-MD5Sum: 538598422a47da66d771e183c50cbbfa
-Size: 925968
-Filename: enigma2-hdsatelit-po-ar_0.8.0+git60+05592f019d-r6.xc1_xcyber.ipk
+MD5Sum: b2ef1322ce289f9ed4f2c7d0a8e7493c
+Size: 925970
+Filename: enigma2-hdsatelit-po-ar_0.8.0+git6002+f9829f1398-r6.xc1_xcyber.ipk
 Source: enigma2-hdsatelit.bb
 Description: Traducerea interfetei HD Satelit: ar
 OE: enigma2-hdsatelit
@@ -119,14 +119,14 @@ Priority: optional
 
 
 Package: enigma2-hdsatelit-po-bg
-Version: 0.8.0+git60+05592f019d-r6.xc1
+Version: 0.8.0+git6002+f9829f1398-r6.xc1
 Depends: enigma2-hdsatelit
 Section: base
 Architecture: xcyber
 Maintainer: Monea Software pentru HD Satelit
-MD5Sum: dc1e5cb3d9c594e6482a3df763d84aa6
-Size: 895866
-Filename: enigma2-hdsatelit-po-bg_0.8.0+git60+05592f019d-r6.xc1_xcyber.ipk
+MD5Sum: e2b89f0dec49a8cbe544d9b31c247ec0
+Size: 895868
+Filename: enigma2-hdsatelit-po-bg_0.8.0+git6002+f9829f1398-r6.xc1_xcyber.ipk
 Source: enigma2-hdsatelit.bb
 Description: Traducerea interfetei HD Satelit: bg
 OE: enigma2-hdsatelit
@@ -136,14 +136,14 @@ Priority: optional
 
 
 Package: enigma2-hdsatelit-po-ca
-Version: 0.8.0+git60+05592f019d-r6.xc1
+Version: 0.8.0+git6002+f9829f1398-r6.xc1
 Depends: enigma2-hdsatelit
 Section: base
 Architecture: xcyber
 Maintainer: Monea Software pentru HD Satelit
-MD5Sum: a9118719671eb59c22930dca1c89fd4e
-Size: 803792
-Filename: enigma2-hdsatelit-po-ca_0.8.0+git60+05592f019d-r6.xc1_xcyber.ipk
+MD5Sum: 543b7d5b7e91b2a4438ce9df892f6830
+Size: 803794
+Filename: enigma2-hdsatelit-po-ca_0.8.0+git6002+f9829f1398-r6.xc1_xcyber.ipk
 Source: enigma2-hdsatelit.bb
 Description: Traducerea interfetei HD Satelit: ca
 OE: enigma2-hdsatelit
@@ -153,15 +153,15 @@ Priority: optional
 
 
 Package: enigma2-hdsatelit-po-cs
-Version: 0.8.0+git60+05592f019d-r6.xc1
+Version: 0.8.0+git6002+f9829f1398-r6.xc1
 Depends: enigma2-hdsatelit
-Replaces: enigma2-hdsatelit (<< 0.8.0+git60+05592f019d-r6.xc1)
+Replaces: enigma2-hdsatelit (<< 0.8.0+git6002+f9829f1398-r6.xc1)
 Section: base
 Architecture: xcyber
 Maintainer: Monea Software pentru HD Satelit
-MD5Sum: 09f261d4d7d581bed15ab9cdfedb855c
-Size: 807402
-Filename: enigma2-hdsatelit-po-cs_0.8.0+git60+05592f019d-r6.xc1_xcyber.ipk
+MD5Sum: fe7a3277bf3b73fe7386b5d787bab850
+Size: 807404
+Filename: enigma2-hdsatelit-po-cs_0.8.0+git6002+f9829f1398-r6.xc1_xcyber.ipk
 Source: enigma2-hdsatelit.bb
 Description: Traducerea interfetei HD Satelit: cs
 OE: enigma2-hdsatelit
@@ -171,14 +171,14 @@ Priority: optional
 
 
 Package: enigma2-hdsatelit-po-da
-Version: 0.8.0+git60+05592f019d-r6.xc1
+Version: 0.8.0+git6002+f9829f1398-r6.xc1
 Depends: enigma2-hdsatelit
 Section: base
 Architecture: xcyber
 Maintainer: Monea Software pentru HD Satelit
-MD5Sum: 08d448b0af37f1e2c79302a083cc1dca
-Size: 794698
-Filename: enigma2-hdsatelit-po-da_0.8.0+git60+05592f019d-r6.xc1_xcyber.ipk
+MD5Sum: a374cbe62a9c9998804d079f0186c3c5
+Size: 794700
+Filename: enigma2-hdsatelit-po-da_0.8.0+git6002+f9829f1398-r6.xc1_xcyber.ipk
 Source: enigma2-hdsatelit.bb
 Description: Traducerea interfetei HD Satelit: da
 OE: enigma2-hdsatelit
@@ -188,15 +188,15 @@ Priority: optional
 
 
 Package: enigma2-hdsatelit-po-de
-Version: 0.8.0+git60+05592f019d-r6.xc1
+Version: 0.8.0+git6002+f9829f1398-r6.xc1
 Depends: enigma2-hdsatelit
-Replaces: enigma2-hdsatelit (<< 0.8.0+git60+05592f019d-r6.xc1)
+Replaces: enigma2-hdsatelit (<< 0.8.0+git6002+f9829f1398-r6.xc1)
 Section: base
 Architecture: xcyber
 Maintainer: Monea Software pentru HD Satelit
-MD5Sum: ab58e7d240042de9335b3149498c97bf
-Size: 822624
-Filename: enigma2-hdsatelit-po-de_0.8.0+git60+05592f019d-r6.xc1_xcyber.ipk
+MD5Sum: e71b4af0c53d606ba08db93a38a86f22
+Size: 822626
+Filename: enigma2-hdsatelit-po-de_0.8.0+git6002+f9829f1398-r6.xc1_xcyber.ipk
 Source: enigma2-hdsatelit.bb
 Description: Traducerea interfetei HD Satelit: de
 OE: enigma2-hdsatelit
@@ -206,14 +206,14 @@ Priority: optional
 
 
 Package: enigma2-hdsatelit-po-el
-Version: 0.8.0+git60+05592f019d-r6.xc1
+Version: 0.8.0+git6002+f9829f1398-r6.xc1
 Depends: enigma2-hdsatelit
 Section: base
 Architecture: xcyber
 Maintainer: Monea Software pentru HD Satelit
-MD5Sum: 4cad2cafa8aa5234899bf5e81ea4ae81
-Size: 917878
-Filename: enigma2-hdsatelit-po-el_0.8.0+git60+05592f019d-r6.xc1_xcyber.ipk
+MD5Sum: 672c0698fb011673c396a754976e3db6
+Size: 917880
+Filename: enigma2-hdsatelit-po-el_0.8.0+git6002+f9829f1398-r6.xc1_xcyber.ipk
 Source: enigma2-hdsatelit.bb
 Description: Traducerea interfetei HD Satelit: el
 OE: enigma2-hdsatelit
@@ -223,15 +223,15 @@ Priority: optional
 
 
 Package: enigma2-hdsatelit-po-en
-Version: 0.8.0+git60+05592f019d-r6.xc1
+Version: 0.8.0+git6002+f9829f1398-r6.xc1
 Depends: enigma2-hdsatelit
-Replaces: enigma2-hdsatelit (<< 0.8.0+git60+05592f019d-r6.xc1)
+Replaces: enigma2-hdsatelit (<< 0.8.0+git6002+f9829f1398-r6.xc1)
 Section: base
 Architecture: xcyber
 Maintainer: Monea Software pentru HD Satelit
-MD5Sum: 00da97209c81de6c372e246b0387df2e
+MD5Sum: 6f01c901e1e6f787cf7fbd22db4506cf
 Size: 768014
-Filename: enigma2-hdsatelit-po-en_0.8.0+git60+05592f019d-r6.xc1_xcyber.ipk
+Filename: enigma2-hdsatelit-po-en_0.8.0+git6002+f9829f1398-r6.xc1_xcyber.ipk
 Source: enigma2-hdsatelit.bb
 Description: Traducerea interfetei HD Satelit: en
 OE: enigma2-hdsatelit
@@ -241,15 +241,15 @@ Priority: optional
 
 
 Package: enigma2-hdsatelit-po-es
-Version: 0.8.0+git60+05592f019d-r6.xc1
+Version: 0.8.0+git6002+f9829f1398-r6.xc1
 Depends: enigma2-hdsatelit
-Replaces: enigma2-hdsatelit (<< 0.8.0+git60+05592f019d-r6.xc1)
+Replaces: enigma2-hdsatelit (<< 0.8.0+git6002+f9829f1398-r6.xc1)
 Section: base
 Architecture: xcyber
 Maintainer: Monea Software pentru HD Satelit
-MD5Sum: cc22d772b2b3a9e60fa194208a2a913d
-Size: 803730
-Filename: enigma2-hdsatelit-po-es_0.8.0+git60+05592f019d-r6.xc1_xcyber.ipk
+MD5Sum: 0e5ef63ce4f178b68c82e320bf59b8c2
+Size: 803732
+Filename: enigma2-hdsatelit-po-es_0.8.0+git6002+f9829f1398-r6.xc1_xcyber.ipk
 Source: enigma2-hdsatelit.bb
 Description: Traducerea interfetei HD Satelit: es
 OE: enigma2-hdsatelit
@@ -259,14 +259,14 @@ Priority: optional
 
 
 Package: enigma2-hdsatelit-po-et
-Version: 0.8.0+git60+05592f019d-r6.xc1
+Version: 0.8.0+git6002+f9829f1398-r6.xc1
 Depends: enigma2-hdsatelit
 Section: base
 Architecture: xcyber
 Maintainer: Monea Software pentru HD Satelit
-MD5Sum: 05e2c94d7938ecb5d5d7d3fab2187a85
-Size: 799724
-Filename: enigma2-hdsatelit-po-et_0.8.0+git60+05592f019d-r6.xc1_xcyber.ipk
+MD5Sum: 2417e3f2a2b172788e72648bd516e899
+Size: 799726
+Filename: enigma2-hdsatelit-po-et_0.8.0+git6002+f9829f1398-r6.xc1_xcyber.ipk
 Source: enigma2-hdsatelit.bb
 Description: Traducerea interfetei HD Satelit: et
 OE: enigma2-hdsatelit
@@ -276,14 +276,14 @@ Priority: optional
 
 
 Package: enigma2-hdsatelit-po-fi
-Version: 0.8.0+git60+05592f019d-r6.xc1
+Version: 0.8.0+git6002+f9829f1398-r6.xc1
 Depends: enigma2-hdsatelit
 Section: base
 Architecture: xcyber
 Maintainer: Monea Software pentru HD Satelit
-MD5Sum: ad0f0a2a25db498172edc9474ff4b7dd
-Size: 811256
-Filename: enigma2-hdsatelit-po-fi_0.8.0+git60+05592f019d-r6.xc1_xcyber.ipk
+MD5Sum: 20ddaf633edc4a07b89f46120090a566
+Size: 811258
+Filename: enigma2-hdsatelit-po-fi_0.8.0+git6002+f9829f1398-r6.xc1_xcyber.ipk
 Source: enigma2-hdsatelit.bb
 Description: Traducerea interfetei HD Satelit: fi
 OE: enigma2-hdsatelit
@@ -293,15 +293,15 @@ Priority: optional
 
 
 Package: enigma2-hdsatelit-po-fr
-Version: 0.8.0+git60+05592f019d-r6.xc1
+Version: 0.8.0+git6002+f9829f1398-r6.xc1
 Depends: enigma2-hdsatelit
-Replaces: enigma2-hdsatelit (<< 0.8.0+git60+05592f019d-r6.xc1)
+Replaces: enigma2-hdsatelit (<< 0.8.0+git6002+f9829f1398-r6.xc1)
 Section: base
 Architecture: xcyber
 Maintainer: Monea Software pentru HD Satelit
-MD5Sum: 4e0ffa262d57a66d999d1d283d91620d
+MD5Sum: f875de976fcc49141e8cda93d37d599b
 Size: 817354
-Filename: enigma2-hdsatelit-po-fr_0.8.0+git60+05592f019d-r6.xc1_xcyber.ipk
+Filename: enigma2-hdsatelit-po-fr_0.8.0+git6002+f9829f1398-r6.xc1_xcyber.ipk
 Source: enigma2-hdsatelit.bb
 Description: Traducerea interfetei HD Satelit: fr
 OE: enigma2-hdsatelit
@@ -311,14 +311,14 @@ Priority: optional
 
 
 Package: enigma2-hdsatelit-po-fy
-Version: 0.8.0+git60+05592f019d-r6.xc1
+Version: 0.8.0+git6002+f9829f1398-r6.xc1
 Depends: enigma2-hdsatelit
 Section: base
 Architecture: xcyber
 Maintainer: Monea Software pentru HD Satelit
-MD5Sum: 360bf263ecc57b2d904ffa0718da0561
+MD5Sum: 860ef9c1dabc8bc94b56e5416a16825a
 Size: 814178
-Filename: enigma2-hdsatelit-po-fy_0.8.0+git60+05592f019d-r6.xc1_xcyber.ipk
+Filename: enigma2-hdsatelit-po-fy_0.8.0+git6002+f9829f1398-r6.xc1_xcyber.ipk
 Source: enigma2-hdsatelit.bb
 Description: Traducerea interfetei HD Satelit: fy
 OE: enigma2-hdsatelit
@@ -328,14 +328,14 @@ Priority: optional
 
 
 Package: enigma2-hdsatelit-po-hr
-Version: 0.8.0+git60+05592f019d-r6.xc1
+Version: 0.8.0+git6002+f9829f1398-r6.xc1
 Depends: enigma2-hdsatelit
 Section: base
 Architecture: xcyber
 Maintainer: Monea Software pentru HD Satelit
-MD5Sum: 58748e94491a04592f0b9f10b4416886
-Size: 797974
-Filename: enigma2-hdsatelit-po-hr_0.8.0+git60+05592f019d-r6.xc1_xcyber.ipk
+MD5Sum: e49033d0491a9f05a7eaadfb71edac8f
+Size: 797976
+Filename: enigma2-hdsatelit-po-hr_0.8.0+git6002+f9829f1398-r6.xc1_xcyber.ipk
 Source: enigma2-hdsatelit.bb
 Description: Traducerea interfetei HD Satelit: hr
 OE: enigma2-hdsatelit
@@ -345,15 +345,15 @@ Priority: optional
 
 
 Package: enigma2-hdsatelit-po-hu
-Version: 0.8.0+git60+05592f019d-r6.xc1
+Version: 0.8.0+git6002+f9829f1398-r6.xc1
 Depends: enigma2-hdsatelit
-Replaces: enigma2-hdsatelit (<< 0.8.0+git60+05592f019d-r6.xc1)
+Replaces: enigma2-hdsatelit (<< 0.8.0+git6002+f9829f1398-r6.xc1)
 Section: base
 Architecture: xcyber
 Maintainer: Monea Software pentru HD Satelit
-MD5Sum: 8ba18903ef1d70f12cc076516da29e5b
-Size: 829620
-Filename: enigma2-hdsatelit-po-hu_0.8.0+git60+05592f019d-r6.xc1_xcyber.ipk
+MD5Sum: 4d004d6c9012dbdf441a1b99ddb07135
+Size: 829622
+Filename: enigma2-hdsatelit-po-hu_0.8.0+git6002+f9829f1398-r6.xc1_xcyber.ipk
 Source: enigma2-hdsatelit.bb
 Description: Traducerea interfetei HD Satelit: hu
 OE: enigma2-hdsatelit
@@ -363,14 +363,14 @@ Priority: optional
 
 
 Package: enigma2-hdsatelit-po-is
-Version: 0.8.0+git60+05592f019d-r6.xc1
+Version: 0.8.0+git6002+f9829f1398-r6.xc1
 Depends: enigma2-hdsatelit
 Section: base
 Architecture: xcyber
 Maintainer: Monea Software pentru HD Satelit
-MD5Sum: 2436387e6056ecab8dc0c3aa4c60fb1b
-Size: 819672
-Filename: enigma2-hdsatelit-po-is_0.8.0+git60+05592f019d-r6.xc1_xcyber.ipk
+MD5Sum: 75cb76fe899062dcb47264bdf4c7ab2d
+Size: 819674
+Filename: enigma2-hdsatelit-po-is_0.8.0+git6002+f9829f1398-r6.xc1_xcyber.ipk
 Source: enigma2-hdsatelit.bb
 Description: Traducerea interfetei HD Satelit: is
 OE: enigma2-hdsatelit
@@ -380,15 +380,15 @@ Priority: optional
 
 
 Package: enigma2-hdsatelit-po-it
-Version: 0.8.0+git60+05592f019d-r6.xc1
+Version: 0.8.0+git6002+f9829f1398-r6.xc1
 Depends: enigma2-hdsatelit
-Replaces: enigma2-hdsatelit (<< 0.8.0+git60+05592f019d-r6.xc1)
+Replaces: enigma2-hdsatelit (<< 0.8.0+git6002+f9829f1398-r6.xc1)
 Section: base
 Architecture: xcyber
 Maintainer: Monea Software pentru HD Satelit
-MD5Sum: 1cf798b59b3c54065e88c8e6a65fc9c0
+MD5Sum: 3c98a32e988626747e69b87e034641be
 Size: 800900
-Filename: enigma2-hdsatelit-po-it_0.8.0+git60+05592f019d-r6.xc1_xcyber.ipk
+Filename: enigma2-hdsatelit-po-it_0.8.0+git6002+f9829f1398-r6.xc1_xcyber.ipk
 Source: enigma2-hdsatelit.bb
 Description: Traducerea interfetei HD Satelit: it
 OE: enigma2-hdsatelit
@@ -398,14 +398,14 @@ Priority: optional
 
 
 Package: enigma2-hdsatelit-po-lt
-Version: 0.8.0+git60+05592f019d-r6.xc1
+Version: 0.8.0+git6002+f9829f1398-r6.xc1
 Depends: enigma2-hdsatelit
 Section: base
 Architecture: xcyber
 Maintainer: Monea Software pentru HD Satelit
-MD5Sum: 0148e91e74b840fc832887285da2a67e
-Size: 811456
-Filename: enigma2-hdsatelit-po-lt_0.8.0+git60+05592f019d-r6.xc1_xcyber.ipk
+MD5Sum: df79a23f0430f8d53cd1d8b00cc24eee
+Size: 811458
+Filename: enigma2-hdsatelit-po-lt_0.8.0+git6002+f9829f1398-r6.xc1_xcyber.ipk
 Source: enigma2-hdsatelit.bb
 Description: Traducerea interfetei HD Satelit: lt
 OE: enigma2-hdsatelit
@@ -415,14 +415,14 @@ Priority: optional
 
 
 Package: enigma2-hdsatelit-po-lv
-Version: 0.8.0+git60+05592f019d-r6.xc1
+Version: 0.8.0+git6002+f9829f1398-r6.xc1
 Depends: enigma2-hdsatelit
 Section: base
 Architecture: xcyber
 Maintainer: Monea Software pentru HD Satelit
-MD5Sum: bfe5e8e756b9474bc8c5a2950e9f91a5
-Size: 808972
-Filename: enigma2-hdsatelit-po-lv_0.8.0+git60+05592f019d-r6.xc1_xcyber.ipk
+MD5Sum: 9e736be47719e0c79378f289b46c411b
+Size: 808974
+Filename: enigma2-hdsatelit-po-lv_0.8.0+git6002+f9829f1398-r6.xc1_xcyber.ipk
 Source: enigma2-hdsatelit.bb
 Description: Traducerea interfetei HD Satelit: lv
 OE: enigma2-hdsatelit
@@ -432,15 +432,15 @@ Priority: optional
 
 
 Package: enigma2-hdsatelit-po-nl
-Version: 0.8.0+git60+05592f019d-r6.xc1
+Version: 0.8.0+git6002+f9829f1398-r6.xc1
 Depends: enigma2-hdsatelit
-Replaces: enigma2-hdsatelit (<< 0.8.0+git60+05592f019d-r6.xc1)
+Replaces: enigma2-hdsatelit (<< 0.8.0+git6002+f9829f1398-r6.xc1)
 Section: base
 Architecture: xcyber
 Maintainer: Monea Software pentru HD Satelit
-MD5Sum: f877998e617474b2151b0f85ea6170ee
+MD5Sum: ff8bafcafefae135f6ec76bdce5b175b
 Size: 809220
-Filename: enigma2-hdsatelit-po-nl_0.8.0+git60+05592f019d-r6.xc1_xcyber.ipk
+Filename: enigma2-hdsatelit-po-nl_0.8.0+git6002+f9829f1398-r6.xc1_xcyber.ipk
 Source: enigma2-hdsatelit.bb
 Description: Traducerea interfetei HD Satelit: nl
 OE: enigma2-hdsatelit
@@ -450,14 +450,14 @@ Priority: optional
 
 
 Package: enigma2-hdsatelit-po-no
-Version: 0.8.0+git60+05592f019d-r6.xc1
+Version: 0.8.0+git6002+f9829f1398-r6.xc1
 Depends: enigma2-hdsatelit
 Section: base
 Architecture: xcyber
 Maintainer: Monea Software pentru HD Satelit
-MD5Sum: d778fe339225b8faa56a68c0bf368916
-Size: 793100
-Filename: enigma2-hdsatelit-po-no_0.8.0+git60+05592f019d-r6.xc1_xcyber.ipk
+MD5Sum: 016da1bf02c98103975b55f9cfe22854
+Size: 793102
+Filename: enigma2-hdsatelit-po-no_0.8.0+git6002+f9829f1398-r6.xc1_xcyber.ipk
 Source: enigma2-hdsatelit.bb
 Description: Traducerea interfetei HD Satelit: no
 OE: enigma2-hdsatelit
@@ -467,15 +467,15 @@ Priority: optional
 
 
 Package: enigma2-hdsatelit-po-pl
-Version: 0.8.0+git60+05592f019d-r6.xc1
+Version: 0.8.0+git6002+f9829f1398-r6.xc1
 Depends: enigma2-hdsatelit
-Replaces: enigma2-hdsatelit (<< 0.8.0+git60+05592f019d-r6.xc1)
+Replaces: enigma2-hdsatelit (<< 0.8.0+git6002+f9829f1398-r6.xc1)
 Section: base
 Architecture: xcyber
 Maintainer: Monea Software pentru HD Satelit
-MD5Sum: 8402688a3cfed4312a456f9b739cedec
+MD5Sum: 60d3497d3ad319b194e2a210b8e59fe6
 Size: 810530
-Filename: enigma2-hdsatelit-po-pl_0.8.0+git60+05592f019d-r6.xc1_xcyber.ipk
+Filename: enigma2-hdsatelit-po-pl_0.8.0+git6002+f9829f1398-r6.xc1_xcyber.ipk
 Source: enigma2-hdsatelit.bb
 Description: Traducerea interfetei HD Satelit: pl
 OE: enigma2-hdsatelit
@@ -485,15 +485,15 @@ Priority: optional
 
 
 Package: enigma2-hdsatelit-po-pt
-Version: 0.8.0+git60+05592f019d-r6.xc1
+Version: 0.8.0+git6002+f9829f1398-r6.xc1
 Depends: enigma2-hdsatelit
-Replaces: enigma2-hdsatelit (<< 0.8.0+git60+05592f019d-r6.xc1)
+Replaces: enigma2-hdsatelit (<< 0.8.0+git6002+f9829f1398-r6.xc1)
 Section: base
 Architecture: xcyber
 Maintainer: Monea Software pentru HD Satelit
-MD5Sum: 46a40f394299fbf13d157c5ac73eff6d
+MD5Sum: 849dc771dac9a6cbf63dbbf69715ed1a
 Size: 800116
-Filename: enigma2-hdsatelit-po-pt_0.8.0+git60+05592f019d-r6.xc1_xcyber.ipk
+Filename: enigma2-hdsatelit-po-pt_0.8.0+git6002+f9829f1398-r6.xc1_xcyber.ipk
 Source: enigma2-hdsatelit.bb
 Description: Traducerea interfetei HD Satelit: pt
 OE: enigma2-hdsatelit
@@ -503,15 +503,15 @@ Priority: optional
 
 
 Package: enigma2-hdsatelit-po-ro
-Version: 0.8.0+git60+05592f019d-r6.xc1
+Version: 0.8.0+git6002+f9829f1398-r6.xc1
 Depends: enigma2-hdsatelit
-Replaces: enigma2-hdsatelit (<< 0.8.0+git60+05592f019d-r6.xc1)
+Replaces: enigma2-hdsatelit (<< 0.8.0+git6002+f9829f1398-r6.xc1)
 Section: base
 Architecture: xcyber
 Maintainer: Monea Software pentru HD Satelit
-MD5Sum: ed5a617bee97bd14a8e97683b1335f0c
+MD5Sum: 55c3c4b9c89de3788342a550ec4d297c
 Size: 487222
-Filename: enigma2-hdsatelit-po-ro_0.8.0+git60+05592f019d-r6.xc1_xcyber.ipk
+Filename: enigma2-hdsatelit-po-ro_0.8.0+git6002+f9829f1398-r6.xc1_xcyber.ipk
 Source: enigma2-hdsatelit.bb
 Description: Traducerea interfetei HD Satelit: ro
 OE: enigma2-hdsatelit
@@ -521,15 +521,15 @@ Priority: optional
 
 
 Package: enigma2-hdsatelit-po-ru
-Version: 0.8.0+git60+05592f019d-r6.xc1
+Version: 0.8.0+git6002+f9829f1398-r6.xc1
 Depends: enigma2-hdsatelit
-Replaces: enigma2-hdsatelit (<< 0.8.0+git60+05592f019d-r6.xc1)
+Replaces: enigma2-hdsatelit (<< 0.8.0+git6002+f9829f1398-r6.xc1)
 Section: base
 Architecture: xcyber
 Maintainer: Monea Software pentru HD Satelit
-MD5Sum: 4acf3e77900a768527ef82dfadda93fe
+MD5Sum: 0d9018157c881bfe5a85785bf325503e
 Size: 895056
-Filename: enigma2-hdsatelit-po-ru_0.8.0+git60+05592f019d-r6.xc1_xcyber.ipk
+Filename: enigma2-hdsatelit-po-ru_0.8.0+git6002+f9829f1398-r6.xc1_xcyber.ipk
 Source: enigma2-hdsatelit.bb
 Description: Traducerea interfetei HD Satelit: ru
 OE: enigma2-hdsatelit
@@ -539,15 +539,15 @@ Priority: optional
 
 
 Package: enigma2-hdsatelit-po-sk
-Version: 0.8.0+git60+05592f019d-r6.xc1
+Version: 0.8.0+git6002+f9829f1398-r6.xc1
 Depends: enigma2-hdsatelit
-Replaces: enigma2-hdsatelit (<< 0.8.0+git60+05592f019d-r6.xc1)
+Replaces: enigma2-hdsatelit (<< 0.8.0+git6002+f9829f1398-r6.xc1)
 Section: base
 Architecture: xcyber
 Maintainer: Monea Software pentru HD Satelit
-MD5Sum: 02e5f64f433322776aca2785a01e855a
-Size: 810336
-Filename: enigma2-hdsatelit-po-sk_0.8.0+git60+05592f019d-r6.xc1_xcyber.ipk
+MD5Sum: 29d2ed0ea43f7593b343255f6e2d5c21
+Size: 810338
+Filename: enigma2-hdsatelit-po-sk_0.8.0+git6002+f9829f1398-r6.xc1_xcyber.ipk
 Source: enigma2-hdsatelit.bb
 Description: Traducerea interfetei HD Satelit: sk
 OE: enigma2-hdsatelit
@@ -557,14 +557,14 @@ Priority: optional
 
 
 Package: enigma2-hdsatelit-po-sl
-Version: 0.8.0+git60+05592f019d-r6.xc1
+Version: 0.8.0+git6002+f9829f1398-r6.xc1
 Depends: enigma2-hdsatelit
 Section: base
 Architecture: xcyber
 Maintainer: Monea Software pentru HD Satelit
-MD5Sum: de7ce68fa3103ddd0f1e07fe823014f3
-Size: 800586
-Filename: enigma2-hdsatelit-po-sl_0.8.0+git60+05592f019d-r6.xc1_xcyber.ipk
+MD5Sum: ff52ca0c3bb526ab8c790b217709e902
+Size: 800588
+Filename: enigma2-hdsatelit-po-sl_0.8.0+git6002+f9829f1398-r6.xc1_xcyber.ipk
 Source: enigma2-hdsatelit.bb
 Description: Traducerea interfetei HD Satelit: sl
 OE: enigma2-hdsatelit
@@ -574,14 +574,14 @@ Priority: optional
 
 
 Package: enigma2-hdsatelit-po-sq
-Version: 0.8.0+git60+05592f019d-r6.xc1
+Version: 0.8.0+git6002+f9829f1398-r6.xc1
 Depends: enigma2-hdsatelit
 Section: base
 Architecture: xcyber
 Maintainer: Monea Software pentru HD Satelit
-MD5Sum: ed234c8caf74e9ea2511346bbd748db3
-Size: 808168
-Filename: enigma2-hdsatelit-po-sq_0.8.0+git60+05592f019d-r6.xc1_xcyber.ipk
+MD5Sum: 3a8d205f0aeb7de7ee55194763922f86
+Size: 808170
+Filename: enigma2-hdsatelit-po-sq_0.8.0+git6002+f9829f1398-r6.xc1_xcyber.ipk
 Source: enigma2-hdsatelit.bb
 Description: Traducerea interfetei HD Satelit: sq
 OE: enigma2-hdsatelit
@@ -591,14 +591,14 @@ Priority: optional
 
 
 Package: enigma2-hdsatelit-po-sr
-Version: 0.8.0+git60+05592f019d-r6.xc1
+Version: 0.8.0+git6002+f9829f1398-r6.xc1
 Depends: enigma2-hdsatelit
 Section: base
 Architecture: xcyber
 Maintainer: Monea Software pentru HD Satelit
-MD5Sum: f080991be8503e29ab647daf77841dcd
-Size: 805060
-Filename: enigma2-hdsatelit-po-sr_0.8.0+git60+05592f019d-r6.xc1_xcyber.ipk
+MD5Sum: e7a7236ddd15333028d36c5be976589e
+Size: 805062
+Filename: enigma2-hdsatelit-po-sr_0.8.0+git6002+f9829f1398-r6.xc1_xcyber.ipk
 Source: enigma2-hdsatelit.bb
 Description: Traducerea interfetei HD Satelit: sr
 OE: enigma2-hdsatelit
@@ -608,14 +608,14 @@ Priority: optional
 
 
 Package: enigma2-hdsatelit-po-sv
-Version: 0.8.0+git60+05592f019d-r6.xc1
+Version: 0.8.0+git6002+f9829f1398-r6.xc1
 Depends: enigma2-hdsatelit
 Section: base
 Architecture: xcyber
 Maintainer: Monea Software pentru HD Satelit
-MD5Sum: 0e15371279832c35aff660f86cb21082
-Size: 798096
-Filename: enigma2-hdsatelit-po-sv_0.8.0+git60+05592f019d-r6.xc1_xcyber.ipk
+MD5Sum: 806cfcf04231022d6534adddb179f090
+Size: 798098
+Filename: enigma2-hdsatelit-po-sv_0.8.0+git6002+f9829f1398-r6.xc1_xcyber.ipk
 Source: enigma2-hdsatelit.bb
 Description: Traducerea interfetei HD Satelit: sv
 OE: enigma2-hdsatelit
@@ -625,15 +625,15 @@ Priority: optional
 
 
 Package: enigma2-hdsatelit-po-tr
-Version: 0.8.0+git60+05592f019d-r6.xc1
+Version: 0.8.0+git6002+f9829f1398-r6.xc1
 Depends: enigma2-hdsatelit
-Replaces: enigma2-hdsatelit (<< 0.8.0+git60+05592f019d-r6.xc1)
+Replaces: enigma2-hdsatelit (<< 0.8.0+git6002+f9829f1398-r6.xc1)
 Section: base
 Architecture: xcyber
 Maintainer: Monea Software pentru HD Satelit
-MD5Sum: 6a66e195caf93bdbd16a14d38fa76fa3
+MD5Sum: f665077c330b112ad6a0651bdedb0ccc
 Size: 799992
-Filename: enigma2-hdsatelit-po-tr_0.8.0+git60+05592f019d-r6.xc1_xcyber.ipk
+Filename: enigma2-hdsatelit-po-tr_0.8.0+git6002+f9829f1398-r6.xc1_xcyber.ipk
 Source: enigma2-hdsatelit.bb
 Description: Traducerea interfetei HD Satelit: tr
 OE: enigma2-hdsatelit
@@ -643,15 +643,15 @@ Priority: optional
 
 
 Package: enigma2-hdsatelit-po-uk
-Version: 0.8.0+git60+05592f019d-r6.xc1
+Version: 0.8.0+git6002+f9829f1398-r6.xc1
 Depends: enigma2-hdsatelit
-Replaces: enigma2-hdsatelit (<< 0.8.0+git60+05592f019d-r6.xc1)
+Replaces: enigma2-hdsatelit (<< 0.8.0+git6002+f9829f1398-r6.xc1)
 Section: base
 Architecture: xcyber
 Maintainer: Monea Software pentru HD Satelit
-MD5Sum: 98707b0f0fbf5f618f3ea2e6473825ce
-Size: 894364
-Filename: enigma2-hdsatelit-po-uk_0.8.0+git60+05592f019d-r6.xc1_xcyber.ipk
+MD5Sum: 49d8d6e072756bd4e16ea890e33bfa03
+Size: 894366
+Filename: enigma2-hdsatelit-po-uk_0.8.0+git6002+f9829f1398-r6.xc1_xcyber.ipk
 Source: enigma2-hdsatelit.bb
 Description: Traducerea interfetei HD Satelit: uk
 OE: enigma2-hdsatelit
@@ -661,14 +661,14 @@ Priority: optional
 
 
 Package: enigma2-hdsatelit-po-uz
-Version: 0.8.0+git60+05592f019d-r6.xc1
+Version: 0.8.0+git6002+f9829f1398-r6.xc1
 Depends: enigma2-hdsatelit
 Section: base
 Architecture: xcyber
 Maintainer: Monea Software pentru HD Satelit
-MD5Sum: 5d4b09a04c947f1c8adc4296caae0108
-Size: 807318
-Filename: enigma2-hdsatelit-po-uz_0.8.0+git60+05592f019d-r6.xc1_xcyber.ipk
+MD5Sum: 7e473c5e2971f45b37674d2cd65a4500
+Size: 807320
+Filename: enigma2-hdsatelit-po-uz_0.8.0+git6002+f9829f1398-r6.xc1_xcyber.ipk
 Source: enigma2-hdsatelit.bb
 Description: Traducerea interfetei HD Satelit: uz
 OE: enigma2-hdsatelit
@@ -678,15 +678,15 @@ Priority: optional
 
 
 Package: enigma2-hdsatelit-youtube
-Version: 0.8.0+git60+05592f019d-r6.xc1
-Depends: enigma2-hdsatelit (= 0.8.0+git60+05592f019d-r6.xc1)
-Replaces: enigma2-hdsatelit (<< 0.8.0+git60+05592f019d-r6.xc1)
+Version: 0.8.0+git6002+f9829f1398-r6.xc1
+Depends: enigma2-hdsatelit (= 0.8.0+git6002+f9829f1398-r6.xc1)
+Replaces: enigma2-hdsatelit (<< 0.8.0+git6002+f9829f1398-r6.xc1)
 Section: base
 Architecture: xcyber
 Maintainer: Monea Software pentru HD Satelit
-MD5Sum: bcef2f8059050e701e0dea4f84a619c6
-Size: 186072
-Filename: enigma2-hdsatelit-youtube_0.8.0+git60+05592f019d-r6.xc1_xcyber.ipk
+MD5Sum: 9ef300f83cbdaa6746cae7ee97b0bccc
+Size: 186066
+Filename: enigma2-hdsatelit-youtube_0.8.0+git6002+f9829f1398-r6.xc1_xcyber.ipk
 Source: enigma2-hdsatelit.bb
 Description: YouTube HD Satelit
 OE: enigma2-hdsatelit
@@ -696,15 +696,15 @@ Priority: optional
 
 
 Package: enigma2-hdsatelit
-Version: 0.8.0+git60+05592f019d-r6.xc1
+Version: 0.8.0+git6002+f9829f1398-r6.xc1
 Depends: alsa-lib, enigma2-hdsatelit-po-en, enigma2-hdsatelit-po-ro, gstreamer1.0 (>= 1.28.8), hds-calibration-assets (>= 1.0-r1), libc6 (>= 2.44+git0+34106fee69), libcrypto4 (>= 4.1.0), libdvbcsa, libdvbsi++1 (>= 0.3.9+git130+f3c40ea0+f3c40ea6da), libfreetype6 (>= 2.15.0), libfribidi0 (>= 1.0.17), libgif7 (>= 6.1.3), libglib-2.0-0 (>= 2.90.0), libgstpbutils-1.0-0 (>= 1.28.8), libjpeg62 (>= 3.2.0), libpng16-16 (>= 1.6.59), libpython3.14-1.0 (>= 3.14.9), libsigc-3.0-0 (>= 3.6.0), libstdc++6 (>= 16.2.0), libwebp (>= 1.6.0), libxml2 (>= 2.15.4), python3-codecs, python3-compression, python3-core, python3-crypt, python3-cryptography, python3-difflib, python3-email, python3-fcntl, python3-future, python3-image, python3-json, python3-math, python3-mime, python3-misc, python3-mmap, python3-multiprocessing, python3-netclient, python3-netifaces, python3-netserver, python3-pexpect, python3-pickle, python3-pillow, python3-process, python3-puremagic, python3-pyopenssl, python3-pyusb, python3-requests, python3-shell, python3-six, python3-threading, python3-treq, python3-trio, python3-xml
 Recommends: enigma2-hdsatelit-oaweather-compat, enigma2-hdsatelit-youtube, enigma2-plugin-extensions-hdscutlisteditor, enigma2-plugin-extensions-hdsfisiere, enigma2-plugin-extensions-mediascanner, enigma2-plugin-systemplugins-diseqctester, hdsatelit-ajutor, hdsatelit-cauta-dictionar, hdsatelit-opensubtitles
 Section: base
 Architecture: xcyber
 Maintainer: Monea Software pentru HD Satelit
-MD5Sum: 1f04f0fe08c892129d16ab529d234e20
-Size: 32853950
-Filename: enigma2-hdsatelit_0.8.0+git60+05592f019d-r6.xc1_xcyber.ipk
+MD5Sum: f73768d6c117ea7640cd099e522c23e4
+Size: 32849542
+Filename: enigma2-hdsatelit_0.8.0+git6002+f9829f1398-r6.xc1_xcyber.ipk
 Source: enigma2-hdsatelit.bb
 Description: Enigma2 pentru HDSatelit Image (Monea Software pentru HD Satelit)
 OE: enigma2-hdsatelit
@@ -714,14 +714,14 @@ Priority: optional
 
 
 Package: enigma2-plugin-extensions-hdscutlisteditor
-Version: 0.8.0+git60+05592f019d-r6.xc1
+Version: 0.8.0+git6002+f9829f1398-r6.xc1
 Depends: enigma2-hdsatelit
 Section: base
 Architecture: xcyber
 Maintainer: Monea Software pentru HD Satelit
-MD5Sum: e5dfe080093e097e13dc2a5229e1829f
-Size: 11352
-Filename: enigma2-plugin-extensions-hdscutlisteditor_0.8.0+git60+05592f019d-r6.xc1_xcyber.ipk
+MD5Sum: 862c1de12c55cc385503e39e1a7f3956
+Size: 11350
+Filename: enigma2-plugin-extensions-hdscutlisteditor_0.8.0+git6002+f9829f1398-r6.xc1_xcyber.ipk
 Source: enigma2-hdsatelit.bb
 Description: Recording cut editor
 OE: enigma2-hdsatelit
@@ -731,14 +731,14 @@ Priority: optional
 
 
 Package: enigma2-plugin-extensions-hdsfisiere
-Version: 0.8.0+git60+05592f019d-r6.xc1
+Version: 0.8.0+git6002+f9829f1398-r6.xc1
 Depends: enigma2-hdsatelit
 Section: base
 Architecture: xcyber
 Maintainer: Monea Software pentru HD Satelit
-MD5Sum: adf2f476c11d9395f203a2b601c8ffe2
+MD5Sum: 9c6844e64911f70361d685ec22823937
 Size: 13226
-Filename: enigma2-plugin-extensions-hdsfisiere_0.8.0+git60+05592f019d-r6.xc1_xcyber.ipk
+Filename: enigma2-plugin-extensions-hdsfisiere_0.8.0+git6002+f9829f1398-r6.xc1_xcyber.ipk
 Source: enigma2-hdsatelit.bb
 Description: Enigma2 pentru HDSatelit Image (Monea Software pentru HD Satelit)
 OE: enigma2-hdsatelit
@@ -748,14 +748,14 @@ Priority: optional
 
 
 Package: enigma2-plugin-extensions-mediascanner
-Version: 0.8.0+git60+05592f019d-r6.xc1
+Version: 0.8.0+git6002+f9829f1398-r6.xc1
 Depends: enigma2-hdsatelit
 Section: base
 Architecture: xcyber
 Maintainer: Monea Software pentru HD Satelit
-MD5Sum: 32d4fe28e8b8f1b83d49573fb0a8e0ad
-Size: 5450
-Filename: enigma2-plugin-extensions-mediascanner_0.8.0+git60+05592f019d-r6.xc1_xcyber.ipk
+MD5Sum: bc5d93688de302fa8067a30c63bf5c4d
+Size: 5452
+Filename: enigma2-plugin-extensions-mediascanner_0.8.0+git6002+f9829f1398-r6.xc1_xcyber.ipk
 Source: enigma2-hdsatelit.bb
 Description: MediaScanner
 OE: enigma2-hdsatelit
@@ -765,14 +765,14 @@ Priority: optional
 
 
 Package: enigma2-plugin-systemplugins-diseqctester
-Version: 0.8.0+git60+05592f019d-r6.xc1
+Version: 0.8.0+git6002+f9829f1398-r6.xc1
 Depends: enigma2-hdsatelit
 Section: base
 Architecture: xcyber
 Maintainer: Monea Software pentru HD Satelit
-MD5Sum: c219301e27bf540bcc27798f9668482e
-Size: 28732
-Filename: enigma2-plugin-systemplugins-diseqctester_0.8.0+git60+05592f019d-r6.xc1_xcyber.ipk
+MD5Sum: 2cd393a6249e7a4a2888581a2e0a0b8b
+Size: 28734
+Filename: enigma2-plugin-systemplugins-diseqctester_0.8.0+git6002+f9829f1398-r6.xc1_xcyber.ipk
 Source: enigma2-hdsatelit.bb
 Description: Extended DiSEqC test
 OE: enigma2-hdsatelit
